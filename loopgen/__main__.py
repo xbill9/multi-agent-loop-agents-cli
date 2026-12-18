@@ -442,6 +442,7 @@ def cmd_up(args) -> int:
     """Run every generated agent with the system python3; Ctrl+C stops them."""
     loop = load_specs()
     procs = []
+    signal.signal(signal.SIGTERM, signal.default_int_handler)  # stop the servers on kill as on Ctrl+C
     logs = ROOT / ".loopgen/logs"
     logs.mkdir(parents=True, exist_ok=True)
     for name in [*loop["leaves"], loop["orchestrator"]["name"]]:
