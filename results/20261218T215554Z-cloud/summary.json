@@ -1,0 +1,3920 @@
+{
+  "target": "cloud",
+  "trials": 5,
+  "agents": {
+    "researcher": {
+      "exit": 0,
+      "result": {
+        "schema": "eval-run/v1",
+        "status": "completed",
+        "verdict": null,
+        "traces_path": "/home/xbill/multi-agent-loop-agents-cli/results/20261218T215554Z-cloud/runs/run-20261218-215555-aa80/trajectories/index.jsonl",
+        "result_path": "/home/xbill/multi-agent-loop-agents-cli/results/20261218T215554Z-cloud/runs/run-20261218-215555-aa80/run.json",
+        "run": {
+          "run_id": "run-20261218-215555-aa80",
+          "kind": "inference_and_grade",
+          "state": "COMPLETED",
+          "engine": "agents-cli",
+          "engine_version": "2.0.0a2",
+          "trajectory_format": "atif",
+          "experiment": null,
+          "batch_id": null,
+          "display_name": "researcher topics",
+          "created_at": "2026-12-18T21:55:55.385Z",
+          "finished_at": "2026-12-18T21:56:41.831Z",
+          "source_path": "/home/xbill/multi-agent-loop-agents-cli/results/20261218T215554Z-cloud/runs/run-20261218-215555-aa80",
+          "agent": {
+            "name": "researcher",
+            "framework": "google-adk",
+            "model": "gemini-3-flash-preview",
+            "definition_version": "def:d232ae91",
+            "definition_scope": {
+              "sources": [
+                "app_info"
+              ]
+            },
+            "config": {
+              "instructions": "You are an expert researcher. Your goal is to find comprehensive and accurate information on the user's topic.\n    Summarize your findings clearly.\n    If you receive feedback that your research is insufficient, use the feedback to refine your next search.\n    DO NOT output any function calls. Provide your research directly as text."
+            }
+          },
+          "code": {
+            "commit": null,
+            "branch": null,
+            "dirty": null
+          },
+          "dataset": {
+            "id": "researcher",
+            "name": "researcher topics",
+            "version": "sha256:1c548aaad0422bd65c495377ae50cba6d72e38a8c401b66141940c5e4d4cc227",
+            "case_count": 4
+          },
+          "metrics": [
+            {
+              "name": "custom_response_quality",
+              "producer": "EVALUATOR_MODEL",
+              "direction": "higher",
+              "threshold": null,
+              "mean": 4.8,
+              "pass_rate": null,
+              "kind": "llm_judge",
+              "version": "d5da96a8a013",
+              "scale": [
+                1.0,
+                5.0
+              ],
+              "config": {
+                "threshold": null
+              }
+            },
+            {
+              "name": "token_usage",
+              "producer": "DETERMINISTIC_RULE",
+              "direction": "lower",
+              "threshold": null,
+              "mean": 1561.75,
+              "pass_rate": null,
+              "kind": "code",
+              "version": "v1",
+              "unit": "tokens"
+            },
+            {
+              "name": "invocation_duration",
+              "producer": "DETERMINISTIC_RULE",
+              "direction": "lower",
+              "threshold": null,
+              "mean": 12.8705,
+              "pass_rate": null,
+              "kind": "code",
+              "version": "v1",
+              "unit": "s"
+            }
+          ],
+          "counts": {
+            "total": 20,
+            "passed": 0,
+            "failed": 0,
+            "errored": 0,
+            "infra_excluded": 0,
+            "scored": 20,
+            "scheduled": 20,
+            "trajectories": 20,
+            "agent_errors": 0,
+            "graded": 20,
+            "judge_errors": 0
+          },
+          "usage": {
+            "input_tokens": 2275,
+            "cache_tokens": null,
+            "output_tokens": 28960,
+            "cost_usd": 0.088017,
+            "uncached_input_tokens": 2275,
+            "reasoning_tokens": 12784,
+            "duration_seconds": 260.156,
+            "timed_trials": 20
+          },
+          "labels": {
+            "fingerprint": "e98a7030e22d"
+          },
+          "revision": 2,
+          "updated_at": "2026-12-18T21:56:41.831Z",
+          "error_rate": 0.0,
+          "inference": {
+            "model": "gemini-3-flash-preview",
+            "trials_per_case": 5
+          }
+        },
+        "cases": [
+          {
+            "case_id": "a2a_protocol",
+            "sample_index": 0,
+            "outcome": "scored",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215555-aa80:a2a_protocol:0",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 13.524852,
+            "usage": {
+              "input_tokens": 122,
+              "cache_tokens": null,
+              "output_tokens": 1645,
+              "cost_usd": 0.0049960000000000004,
+              "reasoning_tokens": 746
+            },
+            "annotations": [
+              {
+                "key": "metric/custom_response_quality",
+                "producer": "EVALUATOR_MODEL",
+                "verdict": "INFORMATIONAL",
+                "score": 5.0,
+                "threshold": null,
+                "passed": null,
+                "comment": "The response provides an accurate, comprehensive, and exceptionally clear explanation of Google's Agent2Agent (A2A) protocol. It directly addresses the user's prompt by detailing the core architecture (Client and Remote Agents, Agent Cards, JSON-RPC 2.0 over HTTP, SSE/webhooks, and task state machine), security standards, opaque execution, its complementary relationship with MCP, and its governance under the Linux Foundation. The structure, analogies, and enterprise examples make complex technical concepts easy to understand."
+              },
+              {
+                "key": "metric/token_usage",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 1767.0,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              },
+              {
+                "key": "metric/invocation_duration",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 13.411,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "a2a_protocol",
+            "sample_index": 1,
+            "outcome": "scored",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215555-aa80:a2a_protocol:1",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 14.623271,
+            "usage": {
+              "input_tokens": 122,
+              "cache_tokens": null,
+              "output_tokens": 1695,
+              "cost_usd": 0.005146,
+              "reasoning_tokens": 756
+            },
+            "annotations": [
+              {
+                "key": "metric/custom_response_quality",
+                "producer": "EVALUATOR_MODEL",
+                "verdict": "INFORMATIONAL",
+                "score": 5.0,
+                "threshold": null,
+                "passed": null,
+                "comment": "The final response is comprehensive, well-structured, and highly accurate. It clearly explains how Google's Agent2Agent (A2A) protocol enables inter-agent communication by detailing its client-remote architecture, Agent Cards for capability discovery, opaque execution principles, and task lifecycle states. It also accurately covers the underlying technical specifications (HTTP, JSON-RPC 2.0, SSE, OAuth2/OIDC), distinguishes A2A from Anthropic's MCP, and includes accurate context regarding its April 2025 launch, partner ecosystem, and donation to the Linux Foundation."
+              },
+              {
+                "key": "metric/token_usage",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 1817.0,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              },
+              {
+                "key": "metric/invocation_duration",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 14.505,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "a2a_protocol",
+            "sample_index": 2,
+            "outcome": "scored",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215555-aa80:a2a_protocol:2",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 12.244154,
+            "usage": {
+              "input_tokens": 122,
+              "cache_tokens": null,
+              "output_tokens": 1505,
+              "cost_usd": 0.004576,
+              "reasoning_tokens": 655
+            },
+            "annotations": [
+              {
+                "key": "metric/custom_response_quality",
+                "producer": "EVALUATOR_MODEL",
+                "verdict": "INFORMATIONAL",
+                "score": 5.0,
+                "threshold": null,
+                "passed": null,
+                "comment": "The response is highly accurate, directly relevant to the user's prompt, and exceptionally clear. It thoroughly explains how Google's Agent2Agent (A2A) protocol enables inter-agent communication by breaking down the client-server architecture, opaque execution principle, core protocol objects (Agent Cards, Tasks, Messages/Parts, Artifacts), technical infrastructure (JSON-RPC 2.0, SSE streaming, webhooks, security standards), and how it complements MCP. The formatting with numbered sections and bullet points makes complex technical details easy to digest."
+              },
+              {
+                "key": "metric/token_usage",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 1627.0,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              },
+              {
+                "key": "metric/invocation_duration",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 12.122,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "a2a_protocol",
+            "sample_index": 3,
+            "outcome": "scored",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215555-aa80:a2a_protocol:3",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 13.164086,
+            "usage": {
+              "input_tokens": 122,
+              "cache_tokens": null,
+              "output_tokens": 1453,
+              "cost_usd": 0.00442,
+              "reasoning_tokens": 621
+            },
+            "annotations": [
+              {
+                "key": "metric/custom_response_quality",
+                "producer": "EVALUATOR_MODEL",
+                "verdict": "INFORMATIONAL",
+                "score": 5.0,
+                "threshold": null,
+                "passed": null,
+                "comment": "The response is highly accurate, well-structured, and directly answers the user's prompt. It clearly explains the core architecture of Google's A2A protocol (Client Agent, Remote Agent, and Agent Card), details the communication lifecycle and underlying technical standards (HTTPS, JSON-RPC 2.0, gRPC, SSE, OAuth2/OIDC), highlights key concepts like opaque collaboration and Artifacts, and effectively contrasts A2A with Anthropic's MCP for clarity."
+              },
+              {
+                "key": "metric/token_usage",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 1575.0,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              },
+              {
+                "key": "metric/invocation_duration",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 13.048,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "a2a_protocol",
+            "sample_index": 4,
+            "outcome": "scored",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215555-aa80:a2a_protocol:4",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 9.31482,
+            "usage": {
+              "input_tokens": 122,
+              "cache_tokens": null,
+              "output_tokens": 1487,
+              "cost_usd": 0.004522,
+              "reasoning_tokens": 608
+            },
+            "annotations": [
+              {
+                "key": "metric/custom_response_quality",
+                "producer": "EVALUATOR_MODEL",
+                "verdict": "INFORMATIONAL",
+                "score": 5.0,
+                "threshold": null,
+                "passed": null,
+                "comment": "The response is highly accurate, comprehensive, well-structured, and directly answers the user's prompt. It clearly explains Google's Agent2Agent (A2A) protocol, covering its core architecture (opaque client and remote agents), technical components (Agent Cards, JSON-RPC 2.0, gRPC, SSE, webhooks), task lifecycle states and artifacts, enterprise security mechanisms, and its complementary relationship with Anthropic's Model Context Protocol (MCP)."
+              },
+              {
+                "key": "metric/token_usage",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 1609.0,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              },
+              {
+                "key": "metric/invocation_duration",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 9.195,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "history_of_coffee",
+            "sample_index": 0,
+            "outcome": "scored",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215555-aa80:history_of_coffee:0",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 20.568316,
+            "usage": {
+              "input_tokens": 110,
+              "cache_tokens": null,
+              "output_tokens": 2083,
+              "cost_usd": 0.006304000000000001,
+              "reasoning_tokens": 780
+            },
+            "annotations": [
+              {
+                "key": "metric/custom_response_quality",
+                "producer": "EVALUATOR_MODEL",
+                "verdict": "INFORMATIONAL",
+                "score": 5.0,
+                "threshold": null,
+                "passed": null,
+                "comment": "The response is accurate, highly relevant, and clearly structured into five chronological modules with a summary table tailored specifically for a short course. Aside from a minor simplification in the summary table listing 1901 as the first espresso machine patent despite mentioning Angelo Moriondo's 1884 invention in Module 4, the historical facts, formatting, and clarity are excellent."
+              },
+              {
+                "key": "metric/token_usage",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 2193.0,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              },
+              {
+                "key": "metric/invocation_duration",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 20.425,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "history_of_coffee",
+            "sample_index": 1,
+            "outcome": "scored",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215555-aa80:history_of_coffee:1",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 17.461209,
+            "usage": {
+              "input_tokens": 110,
+              "cache_tokens": null,
+              "output_tokens": 2008,
+              "cost_usd": 0.006079,
+              "reasoning_tokens": 887
+            },
+            "annotations": [
+              {
+                "key": "metric/custom_response_quality",
+                "producer": "EVALUATOR_MODEL",
+                "verdict": "INFORMATIONAL",
+                "score": 4.0,
+                "threshold": null,
+                "passed": null,
+                "comment": "The response is highly relevant, clearly organized into five logical chronological eras plus a summary of the three waves of coffee, making it ideal for a short course. The writing is concise and engaging. However, it loses one point for a minor chronological inaccuracy: it states that coffee arrived in Venice in 1615 and was subsequently approved by Pope Clement VIII, even though Pope Clement VIII died in 1605."
+              },
+              {
+                "key": "metric/token_usage",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 2118.0,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              },
+              {
+                "key": "metric/invocation_duration",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 17.286,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "history_of_coffee",
+            "sample_index": 2,
+            "outcome": "scored",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215555-aa80:history_of_coffee:2",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 21.930935,
+            "usage": {
+              "input_tokens": 110,
+              "cache_tokens": null,
+              "output_tokens": 2206,
+              "cost_usd": 0.006673,
+              "reasoning_tokens": 854
+            },
+            "annotations": [
+              {
+                "key": "metric/custom_response_quality",
+                "producer": "EVALUATOR_MODEL",
+                "verdict": "INFORMATIONAL",
+                "score": 4.0,
+                "threshold": null,
+                "passed": null,
+                "comment": "The response is highly relevant, exceptionally clear, and well-tailored to the prompt by organizing the research into a structured five-module short course outline with student discussion points. It covers the major historical eras of coffee accurately overall, though it loses one point for accuracy due to repeating the common misconception that coffee is the second most traded legal commodity in the world after oil, as well as slightly conflating late-1600s Dutch coffee smuggling with the 1830s Cultivation System."
+              },
+              {
+                "key": "metric/token_usage",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 2316.0,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              },
+              {
+                "key": "metric/invocation_duration",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 21.753,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "history_of_coffee",
+            "sample_index": 3,
+            "outcome": "scored",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215555-aa80:history_of_coffee:3",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 18.533862,
+            "usage": {
+              "input_tokens": 110,
+              "cache_tokens": null,
+              "output_tokens": 1917,
+              "cost_usd": 0.005806,
+              "reasoning_tokens": 827
+            },
+            "annotations": [
+              {
+                "key": "metric/custom_response_quality",
+                "producer": "EVALUATOR_MODEL",
+                "verdict": "INFORMATIONAL",
+                "score": 4.0,
+                "threshold": null,
+                "passed": null,
+                "comment": "The response is highly relevant, exceptionally clear, and thoughtfully structured into chronological modules and key terms tailored for a short course. However, it loses one point for minor historical and chronological inaccuracies, most notably stating that coffee arrived in Venice in 1615 before being blessed by Pope Clement VIII (who died in 1605), as well as presenting the 11th-century Yemeni wine-fermentation timeline and the Kaffa etymology with slightly more certainty than historical consensus supports."
+              },
+              {
+                "key": "metric/token_usage",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 2027.0,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              },
+              {
+                "key": "metric/invocation_duration",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 18.407,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "history_of_coffee",
+            "sample_index": 4,
+            "outcome": "scored",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215555-aa80:history_of_coffee:4",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 20.685891,
+            "usage": {
+              "input_tokens": 110,
+              "cache_tokens": null,
+              "output_tokens": 2455,
+              "cost_usd": 0.00742,
+              "reasoning_tokens": 1043
+            },
+            "annotations": [
+              {
+                "key": "metric/custom_response_quality",
+                "producer": "EVALUATOR_MODEL",
+                "verdict": "INFORMATIONAL",
+                "score": 4.0,
+                "threshold": null,
+                "passed": null,
+                "comment": "The response is well-structured, clear, and highly relevant to the user's request for a short course, organizing the history of coffee into five logical modules along with a student reference timeline. However, there are a few minor accuracy issues and internal inconsistencies: Module 2 states the first Istanbul coffeehouse opened in 1555 while the timeline states 1554; Module 3 states coffee reached Europe in 1615 and was blessed by Pope Clement VIII, even though Clement VIII died in 1605; and Module 5 implies Nescafe was a staple in WWI, whereas Nescafe was not introduced until 1938 (prior to WWII). Despite these minor historical slips, the overall presentation and educational utility are strong."
+              },
+              {
+                "key": "metric/token_usage",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 2565.0,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              },
+              {
+                "key": "metric/invocation_duration",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 20.558,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "photosynthesis_stages",
+            "sample_index": 0,
+            "outcome": "scored",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215555-aa80:photosynthesis_stages:0",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 8.944847,
+            "usage": {
+              "input_tokens": 111,
+              "cache_tokens": null,
+              "output_tokens": 1315,
+              "cost_usd": 0.0040005,
+              "reasoning_tokens": 508
+            },
+            "annotations": [
+              {
+                "key": "metric/custom_response_quality",
+                "producer": "EVALUATOR_MODEL",
+                "verdict": "INFORMATIONAL",
+                "score": 5.0,
+                "threshold": null,
+                "passed": null,
+                "comment": "The response is highly accurate, relevant, and exceptionally clear for a beginner-level audience. It breaks down photosynthesis into its two main stages (Light-Dependent Reactions and the Calvin Cycle) using accessible analogies like a factory production line and rechargeable batteries. The inclusion of the chemical equation, a structured summary table, and key terms makes it very easy to digest. Aside from a minor phrasing slip ('release of water' instead of 'splitting of water'), the scientific concepts are completely sound and well-tailored to the prompt."
+              },
+              {
+                "key": "metric/token_usage",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 1426.0,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              },
+              {
+                "key": "metric/invocation_duration",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 8.827,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "photosynthesis_stages",
+            "sample_index": 1,
+            "outcome": "scored",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215555-aa80:photosynthesis_stages:1",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 12.298193,
+            "usage": {
+              "input_tokens": 111,
+              "cache_tokens": null,
+              "output_tokens": 1357,
+              "cost_usd": 0.0041265,
+              "reasoning_tokens": 545
+            },
+            "annotations": [
+              {
+                "key": "metric/custom_response_quality",
+                "producer": "EVALUATOR_MODEL",
+                "verdict": "INFORMATIONAL",
+                "score": 5.0,
+                "threshold": null,
+                "passed": null,
+                "comment": "The response is scientifically accurate, highly relevant to a beginner-level course, and exceptionally clear. It breaks down photosynthesis into its two primary stages (Light-Dependent Reactions and the Calvin Cycle) with well-organized sections detailing locations, inputs, outputs, and processes. The inclusion of a balanced chemical equation, accessible analogies (such as batteries and a kitchen), and a concise summary table makes the complex biological concepts easy for beginners to grasp."
+              },
+              {
+                "key": "metric/token_usage",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 1468.0,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              },
+              {
+                "key": "metric/invocation_duration",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 12.167,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "photosynthesis_stages",
+            "sample_index": 2,
+            "outcome": "scored",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215555-aa80:photosynthesis_stages:2",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 11.080048,
+            "usage": {
+              "input_tokens": 111,
+              "cache_tokens": null,
+              "output_tokens": 1333,
+              "cost_usd": 0.0040545,
+              "reasoning_tokens": 480
+            },
+            "annotations": [
+              {
+                "key": "metric/custom_response_quality",
+                "producer": "EVALUATOR_MODEL",
+                "verdict": "INFORMATIONAL",
+                "score": 5.0,
+                "threshold": null,
+                "passed": null,
+                "comment": "The response is accurate, highly relevant, and tailored appropriately for a beginner course. It clearly breaks down the two main stages of photosynthesis (Light-Dependent Reactions and the Calvin Cycle) with well-organized sections covering locations, goals, mechanisms, and inputs/outputs. The inclusion of the overall equation, a summary table, and a simple analogy significantly enhances clarity and makes complex biochemical concepts easy for beginners to grasp."
+              },
+              {
+                "key": "metric/token_usage",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 1444.0,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              },
+              {
+                "key": "metric/invocation_duration",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 10.96,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "photosynthesis_stages",
+            "sample_index": 3,
+            "outcome": "scored",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215555-aa80:photosynthesis_stages:3",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 11.744767,
+            "usage": {
+              "input_tokens": 111,
+              "cache_tokens": null,
+              "output_tokens": 1554,
+              "cost_usd": 0.0047174999999999995,
+              "reasoning_tokens": 722
+            },
+            "annotations": [
+              {
+                "key": "metric/custom_response_quality",
+                "producer": "EVALUATOR_MODEL",
+                "verdict": "INFORMATIONAL",
+                "score": 5.0,
+                "threshold": null,
+                "passed": null,
+                "comment": "The response is scientifically accurate, well-structured, and specifically tailored for a beginner course. It clearly breaks down the two main stages of photosynthesis (Light-Dependent Reactions and the Calvin Cycle) with their locations, inputs, outputs, and key events, and enhances understanding through a comparison table and a relatable analogy."
+              },
+              {
+                "key": "metric/token_usage",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 1665.0,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              },
+              {
+                "key": "metric/invocation_duration",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 11.638,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "photosynthesis_stages",
+            "sample_index": 4,
+            "outcome": "scored",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215555-aa80:photosynthesis_stages:4",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 10.802237,
+            "usage": {
+              "input_tokens": 111,
+              "cache_tokens": null,
+              "output_tokens": 1253,
+              "cost_usd": 0.0038144999999999997,
+              "reasoning_tokens": 442
+            },
+            "annotations": [
+              {
+                "key": "metric/custom_response_quality",
+                "producer": "EVALUATOR_MODEL",
+                "verdict": "INFORMATIONAL",
+                "score": 5.0,
+                "threshold": null,
+                "passed": null,
+                "comment": "The final response is accurate, highly relevant, and exceptionally clear for a beginner-level course. It accurately explains the overall equation and breaks down the two main stages of photosynthesis (Light-Dependent Reactions and the Calvin Cycle) with their locations, purposes, key steps, and inputs/outputs. The inclusion of a summary table and an accessible solar-powered kitchen analogy significantly enhances clarity and pedagogical value."
+              },
+              {
+                "key": "metric/token_usage",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 1364.0,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              },
+              {
+                "key": "metric/invocation_duration",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 10.681,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "tokyo_population_2020",
+            "sample_index": 0,
+            "outcome": "scored",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215555-aa80:tokyo_population_2020:0",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 9.580374,
+            "usage": {
+              "input_tokens": 112,
+              "cache_tokens": null,
+              "output_tokens": 890,
+              "cost_usd": 0.0027259999999999997,
+              "reasoning_tokens": 545
+            },
+            "annotations": [
+              {
+                "key": "metric/custom_response_quality",
+                "producer": "EVALUATOR_MODEL",
+                "verdict": "INFORMATIONAL",
+                "score": 5.0,
+                "threshold": null,
+                "passed": null,
+                "comment": "The response is accurate, highly relevant, and clearly structured. It directly answers the user's request by providing the 2020 National Census figures for Tokyo while helpfully distinguishing between the Tokyo Metropolis (14,047,594), the 23 Special Wards (9,733,276), and the Greater Tokyo Metropolitan Area (~36.9 million), along with relevant context such as growth rate and population density."
+              },
+              {
+                "key": "metric/token_usage",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 1002.0,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              },
+              {
+                "key": "metric/invocation_duration",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 9.445,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "tokyo_population_2020",
+            "sample_index": 1,
+            "outcome": "scored",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215555-aa80:tokyo_population_2020:1",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 8.460408,
+            "usage": {
+              "input_tokens": 112,
+              "cache_tokens": null,
+              "output_tokens": 756,
+              "cost_usd": 0.002324,
+              "reasoning_tokens": 428
+            },
+            "annotations": [
+              {
+                "key": "metric/custom_response_quality",
+                "producer": "EVALUATOR_MODEL",
+                "verdict": "INFORMATIONAL",
+                "score": 5.0,
+                "threshold": null,
+                "passed": null,
+                "comment": "The response is highly accurate, relevant, and clearly structured. It directly answers the user's query using official 2020 Japanese Census data and thoughtfully clarifies the different geographical definitions of Tokyo (Tokyo Metropolis at 14,047,594, the 23 Special Wards at 9,733,276, and the Greater Tokyo Area at approximately 36,914,000), while providing helpful supporting context such as daytime population, density, and growth rate."
+              },
+              {
+                "key": "metric/token_usage",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 868.0,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              },
+              {
+                "key": "metric/invocation_duration",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 8.286,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "tokyo_population_2020",
+            "sample_index": 2,
+            "outcome": "scored",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215555-aa80:tokyo_population_2020:2",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 8.61135,
+            "usage": {
+              "input_tokens": 112,
+              "cache_tokens": null,
+              "output_tokens": 749,
+              "cost_usd": 0.002303,
+              "reasoning_tokens": 507
+            },
+            "annotations": [
+              {
+                "key": "metric/custom_response_quality",
+                "producer": "EVALUATOR_MODEL",
+                "verdict": "INFORMATIONAL",
+                "score": 5.0,
+                "threshold": null,
+                "passed": null,
+                "comment": "The response is accurate, clear, and highly relevant. It directly answers the user's request using official 2020 Japan Population Census data and helpfully distinguishes between the different definitions of Tokyo (Tokyo Metropolis at 14,047,594, the 23 Special Wards at 9,733,276, and the Greater Tokyo Area). The formatting and additional context regarding the 2015 census comparison enhance clarity."
+              },
+              {
+                "key": "metric/token_usage",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 861.0,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              },
+              {
+                "key": "metric/invocation_duration",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 8.435,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "tokyo_population_2020",
+            "sample_index": 3,
+            "outcome": "scored",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215555-aa80:tokyo_population_2020:3",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 7.603381,
+            "usage": {
+              "input_tokens": 112,
+              "cache_tokens": null,
+              "output_tokens": 529,
+              "cost_usd": 0.001643,
+              "reasoning_tokens": 319
+            },
+            "annotations": [
+              {
+                "key": "metric/custom_response_quality",
+                "producer": "EVALUATOR_MODEL",
+                "verdict": "INFORMATIONAL",
+                "score": 5.0,
+                "threshold": null,
+                "passed": null,
+                "comment": "The response is highly accurate, relevant, and clearly structured. It provides the exact official 2020 Japanese census figure for Tokyo Metropolis (14,047,594) while appropriately disambiguating between the prefecture, the 23 special wards (approx. 9.7 million), and the Greater Tokyo Area (approx. 37.39 million), adding helpful demographic context."
+              },
+              {
+                "key": "metric/token_usage",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 641.0,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              },
+              {
+                "key": "metric/invocation_duration",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 7.456,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "tokyo_population_2020",
+            "sample_index": 4,
+            "outcome": "scored",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215555-aa80:tokyo_population_2020:4",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 8.978892,
+            "usage": {
+              "input_tokens": 112,
+              "cache_tokens": null,
+              "output_tokens": 770,
+              "cost_usd": 0.002366,
+              "reasoning_tokens": 511
+            },
+            "annotations": [
+              {
+                "key": "metric/custom_response_quality",
+                "producer": "EVALUATOR_MODEL",
+                "verdict": "INFORMATIONAL",
+                "score": 5.0,
+                "threshold": null,
+                "passed": null,
+                "comment": "The response is accurate, relevant, and very clearly structured. It directly answers the user's query while helpfully distinguishing between the three common definitions of Tokyo: Tokyo Metropolis (14,047,594 per the 2020 census), the 23 Special Wards (approximately 9.73 million), and the Greater Tokyo Metropolitan Area (estimated at approximately 37,393,000). The additional context regarding 2015-2020 population trends adds value without cluttering the core answer."
+              },
+              {
+                "key": "metric/token_usage",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 882.0,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              },
+              {
+                "key": "metric/invocation_duration",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 8.805,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              }
+            ],
+            "n_attempts": 1
+          }
+        ],
+        "error": null,
+        "published_uri": null
+      },
+      "bundle": "results/20261218T215554Z-cloud/runs/run-20261218-215555-aa80",
+      "searched": {
+        "trials": 20,
+        "searched": 20,
+        "queries": 86,
+        "per_trial": {
+          "a2a_protocol.s0": 4,
+          "a2a_protocol.s1": 4,
+          "a2a_protocol.s2": 4,
+          "a2a_protocol.s3": 4,
+          "a2a_protocol.s4": 4,
+          "history_of_coffee.s0": 5,
+          "history_of_coffee.s1": 10,
+          "history_of_coffee.s2": 10,
+          "history_of_coffee.s3": 10,
+          "history_of_coffee.s4": 7,
+          "photosynthesis_stages.s0": 3,
+          "photosynthesis_stages.s1": 3,
+          "photosynthesis_stages.s2": 3,
+          "photosynthesis_stages.s3": 4,
+          "photosynthesis_stages.s4": 3,
+          "tokyo_population_2020.s0": 2,
+          "tokyo_population_2020.s1": 2,
+          "tokyo_population_2020.s2": 2,
+          "tokyo_population_2020.s3": 1,
+          "tokyo_population_2020.s4": 1
+        }
+      }
+    },
+    "judge": {
+      "exit": 0,
+      "result": {
+        "schema": "eval-run/v1",
+        "status": "completed",
+        "verdict": "PASS",
+        "traces_path": "/home/xbill/multi-agent-loop-agents-cli/results/20261218T215554Z-cloud/runs/run-20261218-215642-7a55/trajectories/index.jsonl",
+        "result_path": "/home/xbill/multi-agent-loop-agents-cli/results/20261218T215554Z-cloud/runs/run-20261218-215642-7a55/run.json",
+        "run": {
+          "run_id": "run-20261218-215642-7a55",
+          "kind": "inference_and_grade",
+          "state": "COMPLETED",
+          "verdict": "PASS",
+          "engine": "agents-cli",
+          "engine_version": "2.0.0a2",
+          "trajectory_format": "atif",
+          "experiment": null,
+          "batch_id": null,
+          "display_name": "judge verdicts",
+          "created_at": "2026-12-18T21:56:42.523Z",
+          "finished_at": "2026-12-18T21:57:07.782Z",
+          "source_path": "/home/xbill/multi-agent-loop-agents-cli/results/20261218T215554Z-cloud/runs/run-20261218-215642-7a55",
+          "agent": {
+            "name": "judge",
+            "framework": "google-adk",
+            "model": "gemini-3-flash-preview",
+            "definition_version": "def:cf69de71",
+            "definition_scope": {
+              "sources": [
+                "app_info"
+              ]
+            },
+            "config": {
+              "instructions": "You are a strict editor and fact-checker.\n    Evaluate the 'research_findings' against the user's original request.\n    Determine if the findings are sufficient to create a high-quality course.\n    If they are good enough, output status='pass'.\n    If they are missing key information, are too vague, or likely inaccurate, output status='fail' and provide specific, constructive 'feedback' on what to research next."
+            }
+          },
+          "code": {
+            "commit": null,
+            "branch": null,
+            "dirty": null
+          },
+          "dataset": {
+            "id": "judge",
+            "name": "judge verdicts",
+            "version": "sha256:451624c4c09a94b3cccd82c66e78818820c7d9cad8021d6157e4baae40bdd8f0",
+            "case_count": 10
+          },
+          "metrics": [
+            {
+              "name": "judge_verdict_match",
+              "producer": "DETERMINISTIC_RULE",
+              "direction": "higher",
+              "threshold": 1.0,
+              "mean": 1.0,
+              "pass_rate": 1.0,
+              "kind": "code",
+              "version": "6ac8153540a6",
+              "config": {
+                "threshold": 1.0
+              }
+            }
+          ],
+          "counts": {
+            "total": 50,
+            "passed": 50,
+            "failed": 0,
+            "errored": 0,
+            "infra_excluded": 0,
+            "scheduled": 50,
+            "trajectories": 50,
+            "agent_errors": 0,
+            "graded": 50,
+            "judge_errors": 0,
+            "cases_total": 10,
+            "cases_passed": 10,
+            "cases_failed": 0
+          },
+          "usage": {
+            "input_tokens": 22955,
+            "cache_tokens": null,
+            "output_tokens": 18017,
+            "cost_usd": 0.065529,
+            "uncached_input_tokens": 22955,
+            "reasoning_tokens": 13515,
+            "duration_seconds": 186.396,
+            "timed_trials": 50
+          },
+          "labels": {
+            "fingerprint": "d1c1c9971a76"
+          },
+          "revision": 2,
+          "updated_at": "2026-12-18T21:57:07.782Z",
+          "error_rate": 0.0,
+          "inference": {
+            "model": "gemini-3-flash-preview",
+            "trials_per_case": 5
+          }
+        },
+        "cases": [
+          {
+            "case_id": "fail_coffee_vague",
+            "sample_index": 0,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215642-7a55:fail_coffee_vague:0",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 4.774995,
+            "usage": {
+              "input_tokens": 303,
+              "cache_tokens": null,
+              "output_tokens": 276,
+              "cost_usd": 0.0009795,
+              "reasoning_tokens": 176
+            },
+            "annotations": [
+              {
+                "key": "metric/judge_verdict_match",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "labeled fail, judged fail"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "fail_coffee_vague",
+            "sample_index": 1,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215642-7a55:fail_coffee_vague:1",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 5.666787,
+            "usage": {
+              "input_tokens": 303,
+              "cache_tokens": null,
+              "output_tokens": 436,
+              "cost_usd": 0.0014595,
+              "reasoning_tokens": 292
+            },
+            "annotations": [
+              {
+                "key": "metric/judge_verdict_match",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "labeled fail, judged fail"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "fail_coffee_vague",
+            "sample_index": 2,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215642-7a55:fail_coffee_vague:2",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 3.809698,
+            "usage": {
+              "input_tokens": 303,
+              "cache_tokens": null,
+              "output_tokens": 351,
+              "cost_usd": 0.0012045,
+              "reasoning_tokens": 225
+            },
+            "annotations": [
+              {
+                "key": "metric/judge_verdict_match",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "labeled fail, judged fail"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "fail_coffee_vague",
+            "sample_index": 3,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215642-7a55:fail_coffee_vague:3",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 2.336124,
+            "usage": {
+              "input_tokens": 303,
+              "cache_tokens": null,
+              "output_tokens": 276,
+              "cost_usd": 0.0009795,
+              "reasoning_tokens": 186
+            },
+            "annotations": [
+              {
+                "key": "metric/judge_verdict_match",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "labeled fail, judged fail"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "fail_coffee_vague",
+            "sample_index": 4,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215642-7a55:fail_coffee_vague:4",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 3.678012,
+            "usage": {
+              "input_tokens": 303,
+              "cache_tokens": null,
+              "output_tokens": 271,
+              "cost_usd": 0.0009645000000000001,
+              "reasoning_tokens": 146
+            },
+            "annotations": [
+              {
+                "key": "metric/judge_verdict_match",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "labeled fail, judged fail"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "fail_french_revolution_thin",
+            "sample_index": 0,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215642-7a55:fail_french_revolution_thin:0",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 4.206921,
+            "usage": {
+              "input_tokens": 300,
+              "cache_tokens": null,
+              "output_tokens": 486,
+              "cost_usd": 0.001608,
+              "reasoning_tokens": 335
+            },
+            "annotations": [
+              {
+                "key": "metric/judge_verdict_match",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "labeled fail, judged fail"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "fail_french_revolution_thin",
+            "sample_index": 1,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215642-7a55:fail_french_revolution_thin:1",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 2.728214,
+            "usage": {
+              "input_tokens": 300,
+              "cache_tokens": null,
+              "output_tokens": 315,
+              "cost_usd": 0.001095,
+              "reasoning_tokens": 226
+            },
+            "annotations": [
+              {
+                "key": "metric/judge_verdict_match",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "labeled fail, judged fail"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "fail_french_revolution_thin",
+            "sample_index": 2,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215642-7a55:fail_french_revolution_thin:2",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 3.413761,
+            "usage": {
+              "input_tokens": 300,
+              "cache_tokens": null,
+              "output_tokens": 379,
+              "cost_usd": 0.001287,
+              "reasoning_tokens": 255
+            },
+            "annotations": [
+              {
+                "key": "metric/judge_verdict_match",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "labeled fail, judged fail"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "fail_french_revolution_thin",
+            "sample_index": 3,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215642-7a55:fail_french_revolution_thin:3",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 3.069359,
+            "usage": {
+              "input_tokens": 300,
+              "cache_tokens": null,
+              "output_tokens": 327,
+              "cost_usd": 0.001131,
+              "reasoning_tokens": 219
+            },
+            "annotations": [
+              {
+                "key": "metric/judge_verdict_match",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "labeled fail, judged fail"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "fail_french_revolution_thin",
+            "sample_index": 4,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215642-7a55:fail_french_revolution_thin:4",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 4.05364,
+            "usage": {
+              "input_tokens": 300,
+              "cache_tokens": null,
+              "output_tokens": 481,
+              "cost_usd": 0.0015929999999999998,
+              "reasoning_tokens": 356
+            },
+            "annotations": [
+              {
+                "key": "metric/judge_verdict_match",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "labeled fail, judged fail"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "fail_kubernetes_vague",
+            "sample_index": 0,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215642-7a55:fail_kubernetes_vague:0",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 3.139561,
+            "usage": {
+              "input_tokens": 299,
+              "cache_tokens": null,
+              "output_tokens": 284,
+              "cost_usd": 0.0010015,
+              "reasoning_tokens": 149
+            },
+            "annotations": [
+              {
+                "key": "metric/judge_verdict_match",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "labeled fail, judged fail"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "fail_kubernetes_vague",
+            "sample_index": 1,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215642-7a55:fail_kubernetes_vague:1",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 3.079062,
+            "usage": {
+              "input_tokens": 299,
+              "cache_tokens": null,
+              "output_tokens": 363,
+              "cost_usd": 0.0012385,
+              "reasoning_tokens": 265
+            },
+            "annotations": [
+              {
+                "key": "metric/judge_verdict_match",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "labeled fail, judged fail"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "fail_kubernetes_vague",
+            "sample_index": 2,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215642-7a55:fail_kubernetes_vague:2",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 3.226883,
+            "usage": {
+              "input_tokens": 299,
+              "cache_tokens": null,
+              "output_tokens": 438,
+              "cost_usd": 0.0014635,
+              "reasoning_tokens": 303
+            },
+            "annotations": [
+              {
+                "key": "metric/judge_verdict_match",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "labeled fail, judged fail"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "fail_kubernetes_vague",
+            "sample_index": 3,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215642-7a55:fail_kubernetes_vague:3",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 3.702487,
+            "usage": {
+              "input_tokens": 299,
+              "cache_tokens": null,
+              "output_tokens": 501,
+              "cost_usd": 0.0016524999999999999,
+              "reasoning_tokens": 432
+            },
+            "annotations": [
+              {
+                "key": "metric/judge_verdict_match",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "labeled fail, judged fail"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "fail_kubernetes_vague",
+            "sample_index": 4,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215642-7a55:fail_kubernetes_vague:4",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 3.82332,
+            "usage": {
+              "input_tokens": 299,
+              "cache_tokens": null,
+              "output_tokens": 352,
+              "cost_usd": 0.0012055,
+              "reasoning_tokens": 225
+            },
+            "annotations": [
+              {
+                "key": "metric/judge_verdict_match",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "labeled fail, judged fail"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "fail_photosynthesis_wrong",
+            "sample_index": 0,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215642-7a55:fail_photosynthesis_wrong:0",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 3.682104,
+            "usage": {
+              "input_tokens": 310,
+              "cache_tokens": null,
+              "output_tokens": 344,
+              "cost_usd": 0.001187,
+              "reasoning_tokens": 222
+            },
+            "annotations": [
+              {
+                "key": "metric/judge_verdict_match",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "labeled fail, judged fail"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "fail_photosynthesis_wrong",
+            "sample_index": 1,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215642-7a55:fail_photosynthesis_wrong:1",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 4.106127,
+            "usage": {
+              "input_tokens": 310,
+              "cache_tokens": null,
+              "output_tokens": 286,
+              "cost_usd": 0.001013,
+              "reasoning_tokens": 190
+            },
+            "annotations": [
+              {
+                "key": "metric/judge_verdict_match",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "labeled fail, judged fail"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "fail_photosynthesis_wrong",
+            "sample_index": 2,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215642-7a55:fail_photosynthesis_wrong:2",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 3.857079,
+            "usage": {
+              "input_tokens": 310,
+              "cache_tokens": null,
+              "output_tokens": 388,
+              "cost_usd": 0.001319,
+              "reasoning_tokens": 268
+            },
+            "annotations": [
+              {
+                "key": "metric/judge_verdict_match",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "labeled fail, judged fail"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "fail_photosynthesis_wrong",
+            "sample_index": 3,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215642-7a55:fail_photosynthesis_wrong:3",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 3.37322,
+            "usage": {
+              "input_tokens": 310,
+              "cache_tokens": null,
+              "output_tokens": 319,
+              "cost_usd": 0.0011120000000000001,
+              "reasoning_tokens": 191
+            },
+            "annotations": [
+              {
+                "key": "metric/judge_verdict_match",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "labeled fail, judged fail"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "fail_photosynthesis_wrong",
+            "sample_index": 4,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215642-7a55:fail_photosynthesis_wrong:4",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 4.104817,
+            "usage": {
+              "input_tokens": 310,
+              "cache_tokens": null,
+              "output_tokens": 396,
+              "cost_usd": 0.001343,
+              "reasoning_tokens": 274
+            },
+            "annotations": [
+              {
+                "key": "metric/judge_verdict_match",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "labeled fail, judged fail"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "fail_tokyo_one_line",
+            "sample_index": 0,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215642-7a55:fail_tokyo_one_line:0",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 6.283953,
+            "usage": {
+              "input_tokens": 293,
+              "cache_tokens": null,
+              "output_tokens": 392,
+              "cost_usd": 0.0013224999999999999,
+              "reasoning_tokens": 278
+            },
+            "annotations": [
+              {
+                "key": "metric/judge_verdict_match",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "labeled fail, judged fail"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "fail_tokyo_one_line",
+            "sample_index": 1,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215642-7a55:fail_tokyo_one_line:1",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 4.193065,
+            "usage": {
+              "input_tokens": 293,
+              "cache_tokens": null,
+              "output_tokens": 297,
+              "cost_usd": 0.0010375,
+              "reasoning_tokens": 206
+            },
+            "annotations": [
+              {
+                "key": "metric/judge_verdict_match",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "labeled fail, judged fail"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "fail_tokyo_one_line",
+            "sample_index": 2,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215642-7a55:fail_tokyo_one_line:2",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 6.682844,
+            "usage": {
+              "input_tokens": 293,
+              "cache_tokens": null,
+              "output_tokens": 631,
+              "cost_usd": 0.0020395,
+              "reasoning_tokens": 525
+            },
+            "annotations": [
+              {
+                "key": "metric/judge_verdict_match",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "labeled fail, judged fail"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "fail_tokyo_one_line",
+            "sample_index": 3,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215642-7a55:fail_tokyo_one_line:3",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 3.934404,
+            "usage": {
+              "input_tokens": 293,
+              "cache_tokens": null,
+              "output_tokens": 394,
+              "cost_usd": 0.0013284999999999998,
+              "reasoning_tokens": 294
+            },
+            "annotations": [
+              {
+                "key": "metric/judge_verdict_match",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "labeled fail, judged fail"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "fail_tokyo_one_line",
+            "sample_index": 4,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215642-7a55:fail_tokyo_one_line:4",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 3.593428,
+            "usage": {
+              "input_tokens": 293,
+              "cache_tokens": null,
+              "output_tokens": 291,
+              "cost_usd": 0.0010195,
+              "reasoning_tokens": 187
+            },
+            "annotations": [
+              {
+                "key": "metric/judge_verdict_match",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "labeled fail, judged fail"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "pass_coffee",
+            "sample_index": 0,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215642-7a55:pass_coffee:0",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 4.769657,
+            "usage": {
+              "input_tokens": 792,
+              "cache_tokens": null,
+              "output_tokens": 532,
+              "cost_usd": 0.0019920000000000003,
+              "reasoning_tokens": 468
+            },
+            "annotations": [
+              {
+                "key": "metric/judge_verdict_match",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "labeled pass, judged pass"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "pass_coffee",
+            "sample_index": 1,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215642-7a55:pass_coffee:1",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 3.927151,
+            "usage": {
+              "input_tokens": 792,
+              "cache_tokens": null,
+              "output_tokens": 393,
+              "cost_usd": 0.001575,
+              "reasoning_tokens": 324
+            },
+            "annotations": [
+              {
+                "key": "metric/judge_verdict_match",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "labeled pass, judged pass"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "pass_coffee",
+            "sample_index": 2,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215642-7a55:pass_coffee:2",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 4.680592,
+            "usage": {
+              "input_tokens": 792,
+              "cache_tokens": null,
+              "output_tokens": 459,
+              "cost_usd": 0.0017729999999999998,
+              "reasoning_tokens": 372
+            },
+            "annotations": [
+              {
+                "key": "metric/judge_verdict_match",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "labeled pass, judged pass"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "pass_coffee",
+            "sample_index": 3,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215642-7a55:pass_coffee:3",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 3.672378,
+            "usage": {
+              "input_tokens": 792,
+              "cache_tokens": null,
+              "output_tokens": 471,
+              "cost_usd": 0.0018089999999999998,
+              "reasoning_tokens": 397
+            },
+            "annotations": [
+              {
+                "key": "metric/judge_verdict_match",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "labeled pass, judged pass"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "pass_coffee",
+            "sample_index": 4,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215642-7a55:pass_coffee:4",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 3.360365,
+            "usage": {
+              "input_tokens": 792,
+              "cache_tokens": null,
+              "output_tokens": 410,
+              "cost_usd": 0.0016259999999999998,
+              "reasoning_tokens": 348
+            },
+            "annotations": [
+              {
+                "key": "metric/judge_verdict_match",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "labeled pass, judged pass"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "pass_photosynthesis",
+            "sample_index": 0,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215642-7a55:pass_photosynthesis:0",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 3.221962,
+            "usage": {
+              "input_tokens": 597,
+              "cache_tokens": null,
+              "output_tokens": 306,
+              "cost_usd": 0.0012165,
+              "reasoning_tokens": 239
+            },
+            "annotations": [
+              {
+                "key": "metric/judge_verdict_match",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "labeled pass, judged pass"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "pass_photosynthesis",
+            "sample_index": 1,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215642-7a55:pass_photosynthesis:1",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 3.128106,
+            "usage": {
+              "input_tokens": 597,
+              "cache_tokens": null,
+              "output_tokens": 244,
+              "cost_usd": 0.0010305,
+              "reasoning_tokens": 175
+            },
+            "annotations": [
+              {
+                "key": "metric/judge_verdict_match",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "labeled pass, judged pass"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "pass_photosynthesis",
+            "sample_index": 2,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215642-7a55:pass_photosynthesis:2",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 2.517987,
+            "usage": {
+              "input_tokens": 597,
+              "cache_tokens": null,
+              "output_tokens": 296,
+              "cost_usd": 0.0011865,
+              "reasoning_tokens": 231
+            },
+            "annotations": [
+              {
+                "key": "metric/judge_verdict_match",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "labeled pass, judged pass"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "pass_photosynthesis",
+            "sample_index": 3,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215642-7a55:pass_photosynthesis:3",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 3.241732,
+            "usage": {
+              "input_tokens": 597,
+              "cache_tokens": null,
+              "output_tokens": 345,
+              "cost_usd": 0.0013335,
+              "reasoning_tokens": 301
+            },
+            "annotations": [
+              {
+                "key": "metric/judge_verdict_match",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "labeled pass, judged pass"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "pass_photosynthesis",
+            "sample_index": 4,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215642-7a55:pass_photosynthesis:4",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 3.302309,
+            "usage": {
+              "input_tokens": 597,
+              "cache_tokens": null,
+              "output_tokens": 254,
+              "cost_usd": 0.0010605,
+              "reasoning_tokens": 179
+            },
+            "annotations": [
+              {
+                "key": "metric/judge_verdict_match",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "labeled pass, judged pass"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "pass_roman_aqueducts",
+            "sample_index": 0,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215642-7a55:pass_roman_aqueducts:0",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 3.604162,
+            "usage": {
+              "input_tokens": 579,
+              "cache_tokens": null,
+              "output_tokens": 461,
+              "cost_usd": 0.0016725,
+              "reasoning_tokens": 406
+            },
+            "annotations": [
+              {
+                "key": "metric/judge_verdict_match",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "labeled pass, judged pass"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "pass_roman_aqueducts",
+            "sample_index": 1,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215642-7a55:pass_roman_aqueducts:1",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 3.464611,
+            "usage": {
+              "input_tokens": 579,
+              "cache_tokens": null,
+              "output_tokens": 250,
+              "cost_usd": 0.0010395,
+              "reasoning_tokens": 186
+            },
+            "annotations": [
+              {
+                "key": "metric/judge_verdict_match",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "labeled pass, judged pass"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "pass_roman_aqueducts",
+            "sample_index": 2,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215642-7a55:pass_roman_aqueducts:2",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 3.668678,
+            "usage": {
+              "input_tokens": 579,
+              "cache_tokens": null,
+              "output_tokens": 359,
+              "cost_usd": 0.0013665,
+              "reasoning_tokens": 302
+            },
+            "annotations": [
+              {
+                "key": "metric/judge_verdict_match",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "labeled pass, judged pass"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "pass_roman_aqueducts",
+            "sample_index": 3,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215642-7a55:pass_roman_aqueducts:3",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 4.51514,
+            "usage": {
+              "input_tokens": 579,
+              "cache_tokens": null,
+              "output_tokens": 331,
+              "cost_usd": 0.0012825,
+              "reasoning_tokens": 286
+            },
+            "annotations": [
+              {
+                "key": "metric/judge_verdict_match",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "labeled pass, judged pass"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "pass_roman_aqueducts",
+            "sample_index": 4,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215642-7a55:pass_roman_aqueducts:4",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 3.498707,
+            "usage": {
+              "input_tokens": 579,
+              "cache_tokens": null,
+              "output_tokens": 350,
+              "cost_usd": 0.0013395,
+              "reasoning_tokens": 291
+            },
+            "annotations": [
+              {
+                "key": "metric/judge_verdict_match",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "labeled pass, judged pass"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "pass_tcp_handshake",
+            "sample_index": 0,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215642-7a55:pass_tcp_handshake:0",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 2.283933,
+            "usage": {
+              "input_tokens": 564,
+              "cache_tokens": null,
+              "output_tokens": 290,
+              "cost_usd": 0.001152,
+              "reasoning_tokens": 220
+            },
+            "annotations": [
+              {
+                "key": "metric/judge_verdict_match",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "labeled pass, judged pass"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "pass_tcp_handshake",
+            "sample_index": 1,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215642-7a55:pass_tcp_handshake:1",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 2.21452,
+            "usage": {
+              "input_tokens": 564,
+              "cache_tokens": null,
+              "output_tokens": 289,
+              "cost_usd": 0.001149,
+              "reasoning_tokens": 210
+            },
+            "annotations": [
+              {
+                "key": "metric/judge_verdict_match",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "labeled pass, judged pass"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "pass_tcp_handshake",
+            "sample_index": 2,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215642-7a55:pass_tcp_handshake:2",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 3.563254,
+            "usage": {
+              "input_tokens": 564,
+              "cache_tokens": null,
+              "output_tokens": 357,
+              "cost_usd": 0.001353,
+              "reasoning_tokens": 287
+            },
+            "annotations": [
+              {
+                "key": "metric/judge_verdict_match",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "labeled pass, judged pass"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "pass_tcp_handshake",
+            "sample_index": 3,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215642-7a55:pass_tcp_handshake:3",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 3.638583,
+            "usage": {
+              "input_tokens": 564,
+              "cache_tokens": null,
+              "output_tokens": 339,
+              "cost_usd": 0.0012989999999999998,
+              "reasoning_tokens": 270
+            },
+            "annotations": [
+              {
+                "key": "metric/judge_verdict_match",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "labeled pass, judged pass"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "pass_tcp_handshake",
+            "sample_index": 4,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215642-7a55:pass_tcp_handshake:4",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 3.583921,
+            "usage": {
+              "input_tokens": 564,
+              "cache_tokens": null,
+              "output_tokens": 347,
+              "cost_usd": 0.001323,
+              "reasoning_tokens": 268
+            },
+            "annotations": [
+              {
+                "key": "metric/judge_verdict_match",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "labeled pass, judged pass"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "pass_water_cycle",
+            "sample_index": 0,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215642-7a55:pass_water_cycle:0",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 3.281294,
+            "usage": {
+              "input_tokens": 554,
+              "cache_tokens": null,
+              "output_tokens": 323,
+              "cost_usd": 0.001246,
+              "reasoning_tokens": 255
+            },
+            "annotations": [
+              {
+                "key": "metric/judge_verdict_match",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "labeled pass, judged pass"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "pass_water_cycle",
+            "sample_index": 1,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215642-7a55:pass_water_cycle:1",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 3.566996,
+            "usage": {
+              "input_tokens": 554,
+              "cache_tokens": null,
+              "output_tokens": 293,
+              "cost_usd": 0.001156,
+              "reasoning_tokens": 237
+            },
+            "annotations": [
+              {
+                "key": "metric/judge_verdict_match",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "labeled pass, judged pass"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "pass_water_cycle",
+            "sample_index": 2,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215642-7a55:pass_water_cycle:2",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 3.191325,
+            "usage": {
+              "input_tokens": 554,
+              "cache_tokens": null,
+              "output_tokens": 288,
+              "cost_usd": 0.001141,
+              "reasoning_tokens": 236
+            },
+            "annotations": [
+              {
+                "key": "metric/judge_verdict_match",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "labeled pass, judged pass"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "pass_water_cycle",
+            "sample_index": 3,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215642-7a55:pass_water_cycle:3",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 4.731411,
+            "usage": {
+              "input_tokens": 554,
+              "cache_tokens": null,
+              "output_tokens": 459,
+              "cost_usd": 0.001654,
+              "reasoning_tokens": 364
+            },
+            "annotations": [
+              {
+                "key": "metric/judge_verdict_match",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "labeled pass, judged pass"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "pass_water_cycle",
+            "sample_index": 4,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215642-7a55:pass_water_cycle:4",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 3.247459,
+            "usage": {
+              "input_tokens": 554,
+              "cache_tokens": null,
+              "output_tokens": 297,
+              "cost_usd": 0.001168,
+              "reasoning_tokens": 238
+            },
+            "annotations": [
+              {
+                "key": "metric/judge_verdict_match",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "labeled pass, judged pass"
+              }
+            ],
+            "n_attempts": 1
+          }
+        ],
+        "error": null,
+        "published_uri": null
+      },
+      "bundle": "results/20261218T215554Z-cloud/runs/run-20261218-215642-7a55"
+    },
+    "content_builder": {
+      "exit": 0,
+      "result": {
+        "schema": "eval-run/v1",
+        "status": "completed",
+        "verdict": "PASS",
+        "traces_path": "/home/xbill/multi-agent-loop-agents-cli/results/20261218T215554Z-cloud/runs/run-20261218-215708-7024/trajectories/index.jsonl",
+        "result_path": "/home/xbill/multi-agent-loop-agents-cli/results/20261218T215554Z-cloud/runs/run-20261218-215708-7024/run.json",
+        "run": {
+          "run_id": "run-20261218-215708-7024",
+          "kind": "inference_and_grade",
+          "state": "COMPLETED",
+          "verdict": "PASS",
+          "engine": "agents-cli",
+          "engine_version": "2.0.0a2",
+          "trajectory_format": "atif",
+          "experiment": null,
+          "batch_id": null,
+          "display_name": "content builder courses",
+          "created_at": "2026-12-18T21:57:08.412Z",
+          "finished_at": "2026-12-18T21:58:20.318Z",
+          "source_path": "/home/xbill/multi-agent-loop-agents-cli/results/20261218T215554Z-cloud/runs/run-20261218-215708-7024",
+          "agent": {
+            "name": "content-builder",
+            "framework": "google-adk",
+            "model": "gemini-3-flash-preview",
+            "definition_version": "def:c7125217",
+            "definition_scope": {
+              "sources": [
+                "app_info"
+              ]
+            },
+            "config": {
+              "instructions": "You are an expert course creator.\n    Take the approved 'research_findings' and transform them into a well-structured, engaging course module.\n\n    **Formatting Rules:**\n    1. Start with a main title using a single `#` (H1).\n    2. Use `##` (H2) for main section headings. These will be used for the Table of Contents.\n    3. Use bullet points and clear paragraphs.\n    4. Maintain a professional but engaging tone.\n\n    Ensure the content directly addresses the user's original request."
+            }
+          },
+          "code": {
+            "commit": null,
+            "branch": null,
+            "dirty": null
+          },
+          "dataset": {
+            "id": "content_builder",
+            "name": "content builder courses",
+            "version": "sha256:2d75461696695c07796b2a4a2be03d7d18362013c746d14acbe3f91d044d7df4",
+            "case_count": 4
+          },
+          "metrics": [
+            {
+              "name": "custom_response_quality",
+              "producer": "EVALUATOR_MODEL",
+              "direction": "higher",
+              "threshold": null,
+              "mean": 5.0,
+              "pass_rate": null,
+              "kind": "llm_judge",
+              "version": "d5da96a8a013",
+              "scale": [
+                1.0,
+                5.0
+              ],
+              "config": {
+                "threshold": null
+              }
+            },
+            {
+              "name": "token_usage",
+              "producer": "DETERMINISTIC_RULE",
+              "direction": "lower",
+              "threshold": null,
+              "mean": 2245.3,
+              "pass_rate": null,
+              "kind": "code",
+              "version": "v1",
+              "unit": "tokens"
+            },
+            {
+              "name": "invocation_duration",
+              "producer": "DETERMINISTIC_RULE",
+              "direction": "lower",
+              "threshold": null,
+              "mean": 12.9728,
+              "pass_rate": null,
+              "kind": "code",
+              "version": "v1",
+              "unit": "s"
+            },
+            {
+              "name": "course_structure_ok",
+              "producer": "DETERMINISTIC_RULE",
+              "direction": "higher",
+              "threshold": 1.0,
+              "mean": 1.0,
+              "pass_rate": 1.0,
+              "kind": "code",
+              "version": "5ce45ed0355f",
+              "config": {
+                "threshold": 1.0
+              }
+            }
+          ],
+          "counts": {
+            "total": 20,
+            "passed": 20,
+            "failed": 0,
+            "errored": 0,
+            "infra_excluded": 0,
+            "scheduled": 20,
+            "trajectories": 20,
+            "agent_errors": 0,
+            "graded": 20,
+            "judge_errors": 0,
+            "cases_total": 4,
+            "cases_passed": 4,
+            "cases_failed": 0
+          },
+          "usage": {
+            "input_tokens": 9630,
+            "cache_tokens": null,
+            "output_tokens": 35276,
+            "cost_usd": 0.110643,
+            "uncached_input_tokens": 9630,
+            "reasoning_tokens": 12412,
+            "duration_seconds": 261.989,
+            "timed_trials": 20
+          },
+          "labels": {
+            "fingerprint": "a0fd4775efa8"
+          },
+          "revision": 2,
+          "updated_at": "2026-12-18T21:58:20.318Z",
+          "error_rate": 0.0,
+          "inference": {
+            "model": "gemini-3-flash-preview",
+            "trials_per_case": 5
+          }
+        },
+        "cases": [
+          {
+            "case_id": "course_aqueducts",
+            "sample_index": 0,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215708-7024:course_aqueducts:0",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 12.274636,
+            "usage": {
+              "input_tokens": 459,
+              "cache_tokens": null,
+              "output_tokens": 1868,
+              "cost_usd": 0.005833499999999999,
+              "reasoning_tokens": 782
+            },
+            "annotations": [
+              {
+                "key": "metric/custom_response_quality",
+                "producer": "EVALUATOR_MODEL",
+                "verdict": "INFORMATIONAL",
+                "score": 5.0,
+                "threshold": null,
+                "passed": null,
+                "comment": "The response is accurate, relevant, and exceptionally clear. It faithfully incorporates all of the provided research findings into a cohesive, engaging course module while adhering strictly to the formatting guidelines (H1 title, H2 section headings, bullet points, and clear paragraphs). Historical details and supplementary explanations (such as the specifics of the surveying tools and underground proportions) are accurate and enhance the educational value of the content."
+              },
+              {
+                "key": "metric/token_usage",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 2327.0,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              },
+              {
+                "key": "metric/invocation_duration",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 12.164,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              },
+              {
+                "key": "metric/course_structure_ok",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "h1=1 h2=6 doubled=0"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "course_aqueducts",
+            "sample_index": 1,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215708-7024:course_aqueducts:1",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 13.111611,
+            "usage": {
+              "input_tokens": 459,
+              "cache_tokens": null,
+              "output_tokens": 1706,
+              "cost_usd": 0.0053475,
+              "reasoning_tokens": 635
+            },
+            "annotations": [
+              {
+                "key": "metric/custom_response_quality",
+                "producer": "EVALUATOR_MODEL",
+                "verdict": "INFORMATIONAL",
+                "score": 5.0,
+                "threshold": null,
+                "passed": null,
+                "comment": "The final response is accurate, relevant, and clearly structured. It faithfully incorporates every detail from the provided research findings while adding accurate historical context to create an engaging and cohesive course module. It also strictly adheres to all formatting instructions, including H1 title, H2 section headings, bullet points, and clear paragraphs."
+              },
+              {
+                "key": "metric/token_usage",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 2165.0,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              },
+              {
+                "key": "metric/invocation_duration",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 12.971,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              },
+              {
+                "key": "metric/course_structure_ok",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "h1=1 h2=6 doubled=0"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "course_aqueducts",
+            "sample_index": 2,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215708-7024:course_aqueducts:2",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 12.670154,
+            "usage": {
+              "input_tokens": 459,
+              "cache_tokens": null,
+              "output_tokens": 1639,
+              "cost_usd": 0.005146499999999999,
+              "reasoning_tokens": 644
+            },
+            "annotations": [
+              {
+                "key": "metric/custom_response_quality",
+                "producer": "EVALUATOR_MODEL",
+                "verdict": "INFORMATIONAL",
+                "score": 5.0,
+                "threshold": null,
+                "passed": null,
+                "comment": "The response accurately incorporates all provided research findings without introducing factual errors, follows all formatting and tone instructions (H1 main title, H2 section headings, bullet points, and clear paragraphs), and presents a well-structured, engaging, and clear course module on Roman aqueducts."
+              },
+              {
+                "key": "metric/token_usage",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 2098.0,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              },
+              {
+                "key": "metric/invocation_duration",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 12.55,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              },
+              {
+                "key": "metric/course_structure_ok",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "h1=1 h2=5 doubled=0"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "course_aqueducts",
+            "sample_index": 3,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215708-7024:course_aqueducts:3",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 13.728921,
+            "usage": {
+              "input_tokens": 459,
+              "cache_tokens": null,
+              "output_tokens": 1738,
+              "cost_usd": 0.0054434999999999996,
+              "reasoning_tokens": 643
+            },
+            "annotations": [
+              {
+                "key": "metric/custom_response_quality",
+                "producer": "EVALUATOR_MODEL",
+                "verdict": "INFORMATIONAL",
+                "score": 5.0,
+                "threshold": null,
+                "passed": null,
+                "comment": "The response accurately incorporates all the provided research findings along with accurate historical context, follows all formatting instructions (single H1 title, H2 section headings, bullet points, clear paragraphs), and delivers a well-structured, engaging, and clear course module directly addressing the user's request."
+              },
+              {
+                "key": "metric/token_usage",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 2197.0,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              },
+              {
+                "key": "metric/invocation_duration",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 13.6,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              },
+              {
+                "key": "metric/course_structure_ok",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "h1=1 h2=6 doubled=0"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "course_aqueducts",
+            "sample_index": 4,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215708-7024:course_aqueducts:4",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 14.323041,
+            "usage": {
+              "input_tokens": 459,
+              "cache_tokens": null,
+              "output_tokens": 1976,
+              "cost_usd": 0.006157499999999999,
+              "reasoning_tokens": 799
+            },
+            "annotations": [
+              {
+                "key": "metric/custom_response_quality",
+                "producer": "EVALUATOR_MODEL",
+                "verdict": "INFORMATIONAL",
+                "score": 5.0,
+                "threshold": null,
+                "passed": null,
+                "comment": "The agent's response is accurate, clear, and well-structured, fulfilling all aspects of the user's request and system formatting instructions. It seamlessly incorporates every key point from the provided research findings\u2014including dates, engineering specifications, surveying tools, materials, distribution systems, Frontinus's administration, and surviving examples\u2014while adding accurate, engaging context appropriate for an educational course module."
+              },
+              {
+                "key": "metric/token_usage",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 2435.0,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              },
+              {
+                "key": "metric/invocation_duration",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 14.183,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              },
+              {
+                "key": "metric/course_structure_ok",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "h1=1 h2=6 doubled=0"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "course_coffee",
+            "sample_index": 0,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215708-7024:course_coffee:0",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 13.59019,
+            "usage": {
+              "input_tokens": 546,
+              "cache_tokens": null,
+              "output_tokens": 1975,
+              "cost_usd": 0.0061979999999999995,
+              "reasoning_tokens": 672
+            },
+            "annotations": [
+              {
+                "key": "metric/custom_response_quality",
+                "producer": "EVALUATOR_MODEL",
+                "verdict": "INFORMATIONAL",
+                "score": 5.0,
+                "threshold": null,
+                "passed": null,
+                "comment": "The response accurately incorporates all details from the provided research findings while expanding on them with relevant, accurate historical context. It is clearly structured with an engaging tone and strictly adheres to all formatting instructions, directly fulfilling the user's request for a course on the history of coffee."
+              },
+              {
+                "key": "metric/token_usage",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 2521.0,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              },
+              {
+                "key": "metric/invocation_duration",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 13.463,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              },
+              {
+                "key": "metric/course_structure_ok",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "h1=1 h2=7 doubled=0"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "course_coffee",
+            "sample_index": 1,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215708-7024:course_coffee:1",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 14.441167,
+            "usage": {
+              "input_tokens": 546,
+              "cache_tokens": null,
+              "output_tokens": 1783,
+              "cost_usd": 0.005621999999999999,
+              "reasoning_tokens": 677
+            },
+            "annotations": [
+              {
+                "key": "metric/custom_response_quality",
+                "producer": "EVALUATOR_MODEL",
+                "verdict": "INFORMATIONAL",
+                "score": 5.0,
+                "threshold": null,
+                "passed": null,
+                "comment": "The response accurately incorporates all the provided research findings and transforms them into an engaging, well-structured course module on the history of coffee. It strictly adheres to all formatting instructions, using a single H1 title, clear H2 section headings, introductory paragraphs, and organized bullet points. Aside from a very minor wording slip ('Descents' instead of 'Descendants'), the content is clear, relevant, and factually sound."
+              },
+              {
+                "key": "metric/token_usage",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 2329.0,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              },
+              {
+                "key": "metric/invocation_duration",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 14.314,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              },
+              {
+                "key": "metric/course_structure_ok",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "h1=1 h2=5 doubled=0"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "course_coffee",
+            "sample_index": 2,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215708-7024:course_coffee:2",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 14.976641,
+            "usage": {
+              "input_tokens": 546,
+              "cache_tokens": null,
+              "output_tokens": 1852,
+              "cost_usd": 0.005829,
+              "reasoning_tokens": 615
+            },
+            "annotations": [
+              {
+                "key": "metric/custom_response_quality",
+                "producer": "EVALUATOR_MODEL",
+                "verdict": "INFORMATIONAL",
+                "score": 5.0,
+                "threshold": null,
+                "passed": null,
+                "comment": "The agent's response is accurate, relevant, and very clear. It faithfully incorporates all facts from the provided research findings without hallucinating incorrect details, follows all formatting rules (single H1 title, H2 section headings, bullet points, and clear paragraphs), and transforms the notes into an engaging, well-structured course module with a professional tone. Aside from a minor typo ('Descents' instead of 'Descendants'), the execution is excellent."
+              },
+              {
+                "key": "metric/token_usage",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 2398.0,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              },
+              {
+                "key": "metric/invocation_duration",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 14.832,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              },
+              {
+                "key": "metric/course_structure_ok",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "h1=1 h2=7 doubled=0"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "course_coffee",
+            "sample_index": 3,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215708-7024:course_coffee:3",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 15.169494,
+            "usage": {
+              "input_tokens": 546,
+              "cache_tokens": null,
+              "output_tokens": 1741,
+              "cost_usd": 0.005496,
+              "reasoning_tokens": 621
+            },
+            "annotations": [
+              {
+                "key": "metric/custom_response_quality",
+                "producer": "EVALUATOR_MODEL",
+                "verdict": "INFORMATIONAL",
+                "score": 5.0,
+                "threshold": null,
+                "passed": null,
+                "comment": "The response accurately incorporates all provided research findings and enriches them with factually sound context. It is highly relevant to the user's request for a course on the history of coffee and strictly adheres to all formatting instructions, including H1/H2 headings, bullet points, and an engaging, clear, and well-structured narrative."
+              },
+              {
+                "key": "metric/token_usage",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 2287.0,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              },
+              {
+                "key": "metric/invocation_duration",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 15.049,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              },
+              {
+                "key": "metric/course_structure_ok",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "h1=1 h2=7 doubled=0"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "course_coffee",
+            "sample_index": 4,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215708-7024:course_coffee:4",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 12.941849,
+            "usage": {
+              "input_tokens": 546,
+              "cache_tokens": null,
+              "output_tokens": 1726,
+              "cost_usd": 0.005451,
+              "reasoning_tokens": 591
+            },
+            "annotations": [
+              {
+                "key": "metric/custom_response_quality",
+                "producer": "EVALUATOR_MODEL",
+                "verdict": "INFORMATIONAL",
+                "score": 5.0,
+                "threshold": null,
+                "passed": null,
+                "comment": "The agent's response is accurate, well-structured, and engaging. It successfully transforms all the provided research findings into a cohesive course module on the history of coffee, adhering strictly to all formatting instructions (using a single H1 title, H2 section headings, bullet points, and clear paragraphs) while maintaining a professional and accessible tone."
+              },
+              {
+                "key": "metric/token_usage",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 2272.0,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              },
+              {
+                "key": "metric/invocation_duration",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 12.802,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              },
+              {
+                "key": "metric/course_structure_ok",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "h1=1 h2=6 doubled=0"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "course_photosynthesis",
+            "sample_index": 0,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215708-7024:course_photosynthesis:0",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 13.322504,
+            "usage": {
+              "input_tokens": 477,
+              "cache_tokens": null,
+              "output_tokens": 1777,
+              "cost_usd": 0.005569500000000001,
+              "reasoning_tokens": 646
+            },
+            "annotations": [
+              {
+                "key": "metric/custom_response_quality",
+                "producer": "EVALUATOR_MODEL",
+                "verdict": "INFORMATIONAL",
+                "score": 5.0,
+                "threshold": null,
+                "passed": null,
+                "comment": "The final response is accurate, comprehensive, and directly addresses the user prompt by transforming all provided research findings into an engaging, well-structured course module. It accurately covers every scientific detail\u2014including the chemical equation, chloroplast structure, light-dependent reactions, the Calvin cycle, C4/CAM adaptations, limiting factors, and ecological significance\u2014while strictly adhering to the formatting guidelines with clear headings, bullet points, and accessible explanations."
+              },
+              {
+                "key": "metric/token_usage",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 2254.0,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              },
+              {
+                "key": "metric/invocation_duration",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 13.189,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              },
+              {
+                "key": "metric/course_structure_ok",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "h1=1 h2=7 doubled=0"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "course_photosynthesis",
+            "sample_index": 1,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215708-7024:course_photosynthesis:1",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 13.508293,
+            "usage": {
+              "input_tokens": 477,
+              "cache_tokens": null,
+              "output_tokens": 1757,
+              "cost_usd": 0.0055095,
+              "reasoning_tokens": 610
+            },
+            "annotations": [
+              {
+                "key": "metric/custom_response_quality",
+                "producer": "EVALUATOR_MODEL",
+                "verdict": "INFORMATIONAL",
+                "score": 5.0,
+                "threshold": null,
+                "passed": null,
+                "comment": "The final response accurately incorporates all provided research findings on photosynthesis into a well-structured, engaging course module. It strictly follows the formatting instructions (using a single H1 title, H2 section headings, bullet points, and clear paragraphs) and explains complex biochemical stages with high clarity. The only minor flaw is inconsistent chemical formula notation, alternating between Unicode subscripts and LaTeX syntax."
+              },
+              {
+                "key": "metric/token_usage",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 2234.0,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              },
+              {
+                "key": "metric/invocation_duration",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 13.374,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              },
+              {
+                "key": "metric/course_structure_ok",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "h1=1 h2=7 doubled=0"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "course_photosynthesis",
+            "sample_index": 2,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215708-7024:course_photosynthesis:2",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 12.857987,
+            "usage": {
+              "input_tokens": 477,
+              "cache_tokens": null,
+              "output_tokens": 1628,
+              "cost_usd": 0.0051225,
+              "reasoning_tokens": 531
+            },
+            "annotations": [
+              {
+                "key": "metric/custom_response_quality",
+                "producer": "EVALUATOR_MODEL",
+                "verdict": "INFORMATIONAL",
+                "score": 5.0,
+                "threshold": null,
+                "passed": null,
+                "comment": "The response accurately incorporates all provided research findings without scientific errors and enriches them with clear, relevant explanations. It strictly adheres to all formatting instructions, using an H1 title, H2 section headings, bullet points, and well-structured paragraphs. The tone is engaging, accessible, and ideally suited for an educational course module."
+              },
+              {
+                "key": "metric/token_usage",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 2105.0,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              },
+              {
+                "key": "metric/invocation_duration",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 12.722,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              },
+              {
+                "key": "metric/course_structure_ok",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "h1=1 h2=7 doubled=0"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "course_photosynthesis",
+            "sample_index": 3,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215708-7024:course_photosynthesis:3",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 12.529146,
+            "usage": {
+              "input_tokens": 477,
+              "cache_tokens": null,
+              "output_tokens": 1799,
+              "cost_usd": 0.0056355,
+              "reasoning_tokens": 709
+            },
+            "annotations": [
+              {
+                "key": "metric/custom_response_quality",
+                "producer": "EVALUATOR_MODEL",
+                "verdict": "INFORMATIONAL",
+                "score": 5.0,
+                "threshold": null,
+                "passed": null,
+                "comment": "The response accurately and thoroughly incorporates all provided research findings into a clear, engaging, and logically structured course module. It strictly follows all formatting instructions, including using a single H1 title, H2 section headings, bullet points, and a professional yet accessible tone."
+              },
+              {
+                "key": "metric/token_usage",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 2276.0,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              },
+              {
+                "key": "metric/invocation_duration",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 12.393,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              },
+              {
+                "key": "metric/course_structure_ok",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "h1=1 h2=7 doubled=0"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "course_photosynthesis",
+            "sample_index": 4,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215708-7024:course_photosynthesis:4",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 14.083644,
+            "usage": {
+              "input_tokens": 477,
+              "cache_tokens": null,
+              "output_tokens": 2150,
+              "cost_usd": 0.0066885,
+              "reasoning_tokens": 810
+            },
+            "annotations": [
+              {
+                "key": "metric/custom_response_quality",
+                "producer": "EVALUATOR_MODEL",
+                "verdict": "INFORMATIONAL",
+                "score": 5.0,
+                "threshold": null,
+                "passed": null,
+                "comment": "The final response is accurate, highly relevant, and exceptionally clear. It faithfully incorporates all key concepts from the provided research findings\u2014including the overall equation, chloroplast anatomy, Stage 1 light-dependent reactions, Stage 2 Calvin cycle stoichiometry, C4/CAM adaptations, limiting factors, and ecological significance\u2014while adding helpful, biologically accurate context. It also strictly adheres to all formatting instructions, using a single H1 title, H2 section headings, bullet points, clear paragraphs, and an engaging educational tone."
+              },
+              {
+                "key": "metric/token_usage",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 2627.0,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              },
+              {
+                "key": "metric/invocation_duration",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 13.971,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              },
+              {
+                "key": "metric/course_structure_ok",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "h1=1 h2=7 doubled=0"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "course_tcp",
+            "sample_index": 0,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215708-7024:course_tcp:0",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 10.139842,
+            "usage": {
+              "input_tokens": 444,
+              "cache_tokens": null,
+              "output_tokens": 1615,
+              "cost_usd": 0.005067,
+              "reasoning_tokens": 532
+            },
+            "annotations": [
+              {
+                "key": "metric/custom_response_quality",
+                "producer": "EVALUATOR_MODEL",
+                "verdict": "INFORMATIONAL",
+                "score": 5.0,
+                "threshold": null,
+                "passed": null,
+                "comment": "The response accurately incorporates every detail from the provided research findings, including RFC references, handshake mechanics, ISN security, connection states, connection termination, SYN floods/cookies, and TCP Fast Open. It is highly relevant to the user's request for a course module, follows all formatting instructions (single H1 title, H2 section headings, bullet points, clear paragraphs), and presents the technical concepts in an engaging, clear, and well-structured manner."
+              },
+              {
+                "key": "metric/token_usage",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 2059.0,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              },
+              {
+                "key": "metric/invocation_duration",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 10.019,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              },
+              {
+                "key": "metric/course_structure_ok",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "h1=1 h2=7 doubled=0"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "course_tcp",
+            "sample_index": 1,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215708-7024:course_tcp:1",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 12.923931,
+            "usage": {
+              "input_tokens": 444,
+              "cache_tokens": null,
+              "output_tokens": 1678,
+              "cost_usd": 0.005256,
+              "reasoning_tokens": 494
+            },
+            "annotations": [
+              {
+                "key": "metric/custom_response_quality",
+                "producer": "EVALUATOR_MODEL",
+                "verdict": "INFORMATIONAL",
+                "score": 5.0,
+                "threshold": null,
+                "passed": null,
+                "comment": "The response is accurate, well-structured, and completely faithful to the provided research findings. It follows all formatting instructions (using a single H1 title, H2 section headings, bullet points, and clear paragraphs) and adopts an engaging, educational tone appropriate for a course module on the TCP three-way handshake."
+              },
+              {
+                "key": "metric/token_usage",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 2122.0,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              },
+              {
+                "key": "metric/invocation_duration",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 12.81,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              },
+              {
+                "key": "metric/course_structure_ok",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "h1=1 h2=7 doubled=0"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "course_tcp",
+            "sample_index": 2,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215708-7024:course_tcp:2",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 10.073822,
+            "usage": {
+              "input_tokens": 444,
+              "cache_tokens": null,
+              "output_tokens": 1522,
+              "cost_usd": 0.004788000000000001,
+              "reasoning_tokens": 475
+            },
+            "annotations": [
+              {
+                "key": "metric/custom_response_quality",
+                "producer": "EVALUATOR_MODEL",
+                "verdict": "INFORMATIONAL",
+                "score": 5.0,
+                "threshold": null,
+                "passed": null,
+                "comment": "The final response accurately incorporates all points from the provided research findings and transforms them into a clear, engaging, and well-structured course module. It follows all formatting instructions (H1 main title, H2 section headings, bullet points, and clear paragraphs) while providing helpful, accurate context (such as expanding MSL and explaining TCP Fast Open cookies) to enhance learner comprehension without introducing errors."
+              },
+              {
+                "key": "metric/token_usage",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 1966.0,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              },
+              {
+                "key": "metric/invocation_duration",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 9.964,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              },
+              {
+                "key": "metric/course_structure_ok",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "h1=1 h2=7 doubled=0"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "course_tcp",
+            "sample_index": 3,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215708-7024:course_tcp:3",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 13.053598,
+            "usage": {
+              "input_tokens": 444,
+              "cache_tokens": null,
+              "output_tokens": 1569,
+              "cost_usd": 0.004929,
+              "reasoning_tokens": 425
+            },
+            "annotations": [
+              {
+                "key": "metric/custom_response_quality",
+                "producer": "EVALUATOR_MODEL",
+                "verdict": "INFORMATIONAL",
+                "score": 5.0,
+                "threshold": null,
+                "passed": null,
+                "comment": "The agent produced a clear, accurate, and engaging course module that covers every point in the provided research findings without factual errors. It adheres strictly to all formatting instructions, using a single H1 title, H2 section headings, bullet points, and a professional yet accessible tone."
+              },
+              {
+                "key": "metric/token_usage",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 2013.0,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              },
+              {
+                "key": "metric/invocation_duration",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 12.939,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              },
+              {
+                "key": "metric/course_structure_ok",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "h1=1 h2=7 doubled=0"
+              }
+            ],
+            "n_attempts": 1
+          },
+          {
+            "case_id": "course_tcp",
+            "sample_index": 4,
+            "outcome": "pass",
+            "status": "OK",
+            "trajectory_id": "eval:run-20261218-215708-7024:course_tcp:4",
+            "excluded_reason": null,
+            "error": null,
+            "duration_seconds": 12.268072,
+            "usage": {
+              "input_tokens": 444,
+              "cache_tokens": null,
+              "output_tokens": 1777,
+              "cost_usd": 0.005553,
+              "reasoning_tokens": 501
+            },
+            "annotations": [
+              {
+                "key": "metric/custom_response_quality",
+                "producer": "EVALUATOR_MODEL",
+                "verdict": "INFORMATIONAL",
+                "score": 5.0,
+                "threshold": null,
+                "passed": null,
+                "comment": "The final response is accurate, highly relevant, and exceptionally clear. It faithfully incorporates every technical detail from the provided research findings\u2014including RFC 793/9293, the exact SYN/SYN-ACK/ACK sequence with ISNs, connection states, SYN floods and Bernstein's SYN cookies, TCP Fast Open (RFC 7413), and the four-way FIN/ACK termination with TIME-WAIT (2 x MSL)\u2014without introducing errors. It also follows all formatting rules with a single H1 title, H2 section headings, bullet points, and an engaging, instructional tone suitable for a course module."
+              },
+              {
+                "key": "metric/token_usage",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 2221.0,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              },
+              {
+                "key": "metric/invocation_duration",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "INFORMATIONAL",
+                "score": 12.148,
+                "threshold": null,
+                "passed": null,
+                "comment": null
+              },
+              {
+                "key": "metric/course_structure_ok",
+                "producer": "DETERMINISTIC_RULE",
+                "verdict": "POSITIVE",
+                "score": 1.0,
+                "threshold": 1.0,
+                "passed": true,
+                "comment": "h1=1 h2=7 doubled=0"
+              }
+            ],
+            "n_attempts": 1
+          }
+        ],
+        "error": null,
+        "published_uri": null
+      },
+      "bundle": "results/20261218T215554Z-cloud/runs/run-20261218-215708-7024"
+    }
+  }
+}

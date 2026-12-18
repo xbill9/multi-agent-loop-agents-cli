@@ -1,0 +1,56 @@
+{
+  "content_builder": {
+    "deploy": {
+      "concurrency": 16,
+      "max_instances": 1,
+      "timeout": 900
+    },
+    "deployed_at": "2026-12-18T21:52:53Z",
+    "hash": "874b1570d382cb23",
+    "seconds": 176,
+    "service": "acli-content-builder",
+    "url": "https://acli-content-builder-289270257791.us-central1.run.app"
+  },
+  "judge": {
+    "deploy": {
+      "concurrency": 16,
+      "max_instances": 1,
+      "timeout": 900
+    },
+    "deployed_at": "2026-12-18T21:49:57Z",
+    "hash": "6c94ed8f18e81cc4",
+    "seconds": 167,
+    "service": "acli-judge",
+    "url": "https://acli-judge-289270257791.us-central1.run.app"
+  },
+  "orchestrator": {
+    "deploy": {
+      "concurrency": 16,
+      "max_instances": 1,
+      "timeout": 900
+    },
+    "deployed_at": "2026-12-18T21:55:41Z",
+    "env": {
+      "CONTENT_BUILDER_AGENT_CARD_URL": "https://acli-content-builder-289270257791.us-central1.run.app/a2a/app/.well-known/agent-card.json",
+      "JUDGE_AGENT_CARD_URL": "https://acli-judge-289270257791.us-central1.run.app/a2a/app/.well-known/agent-card.json",
+      "RESEARCHER_AGENT_CARD_URL": "https://acli-researcher-289270257791.us-central1.run.app/a2a/app/.well-known/agent-card.json"
+    },
+    "hash": "d341112ac7959304",
+    "identity": "serviceAccount:289270257791-compute@developer.gserviceaccount.com",
+    "seconds": 168,
+    "service": "acli-orchestrator",
+    "url": "https://acli-orchestrator-289270257791.us-central1.run.app"
+  },
+  "researcher": {
+    "deploy": {
+      "concurrency": 16,
+      "max_instances": 1,
+      "timeout": 900
+    },
+    "deployed_at": "2026-12-18T21:47:10Z",
+    "hash": "b350c4615ce7a1b2",
+    "seconds": 167,
+    "service": "acli-researcher",
+    "url": "https://acli-researcher-289270257791.us-central1.run.app"
+  }
+}

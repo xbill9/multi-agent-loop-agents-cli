@@ -1,0 +1,87 @@
+{
+  "run_id": "run-20261218-212443-1a00",
+  "format_version": "v1",
+  "revision": 2,
+  "kind": "inference_and_grade",
+  "raw_format": "adk_events",
+  "trajectory_format": "atif",
+  "display_name": "judge verdicts",
+  "candidate": {
+    "name": "judge",
+    "fingerprint": "4eb335f018bb"
+  },
+  "state": "SUCCEEDED",
+  "verdict": "PASS",
+  "create_time": "2026-12-18T21:24:43.166Z",
+  "start_time": "2026-12-18T21:24:43.166Z",
+  "end_time": "2026-12-18T21:25:06.007Z",
+  "updated_at": "2026-12-18T21:25:06.007Z",
+  "engine": {
+    "name": "agents-cli",
+    "version": "2.0.0a2"
+  },
+  "agent": {
+    "name": "judge",
+    "framework": "google-adk",
+    "language": "python",
+    "endpoint": "http://127.0.0.1:8002",
+    "definition_version": "def:7a19e391",
+    "definition_scope": {
+      "sources": [
+        "app_info",
+        "agent_dir"
+      ],
+      "agent_directory": "app",
+      "file_count": 5
+    },
+    "config": {
+      "instructions": "You are a strict editor and fact-checker.\n    Evaluate the 'research_findings' against the user's original request.\n    Determine if the findings are sufficient to create a high-quality course.\n    If they are good enough, output status='pass'.\n    If they are missing key information, are too vague, or likely inaccurate, output status='fail' and provide specific, constructive 'feedback' on what to research next."
+    }
+  },
+  "dataset": {
+    "id": "judge",
+    "name": "judge verdicts",
+    "version": "sha256:451624c4c09a94b3cccd82c66e78818820c7d9cad8021d6157e4baae40bdd8f0",
+    "uri": "/home/xbill/multi-agent-loop-agents-cli/build/judge/tests/eval/datasets/judge.evalset.json",
+    "case_count": 10
+  },
+  "inference": {
+    "model": "gemini-3-flash-preview",
+    "configured_model": "gemini-3-flash-preview",
+    "trials_per_case": 5,
+    "replay": "turns"
+  },
+  "grading": {
+    "metrics": [
+      {
+        "name": "judge_verdict_match",
+        "kind": "code",
+        "version": "6ac8153540a6",
+        "direction": "higher",
+        "threshold": 1.0,
+        "config": {
+          "threshold": 1.0
+        },
+        "aliases": [],
+        "implementation": {
+          "package": "shared-scorer",
+          "version": "0.1.0"
+        },
+        "granularity": "conversation",
+        "aggregation": "single_score"
+      }
+    ]
+  },
+  "error_rate": 0.0,
+  "counts": {
+    "scheduled": 50,
+    "trajectories": 50,
+    "agent_errors": 0,
+    "infra_excluded": 0,
+    "graded": 50,
+    "judge_errors": 0,
+    "cases_total": 10,
+    "cases_passed": 10,
+    "cases_failed": 0
+  }
+}

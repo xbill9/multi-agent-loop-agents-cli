@@ -1,0 +1,244 @@
+{
+  "run_id": "run-20261218-215642-7a55",
+  "revision": 2,
+  "max_crashed_trials": 0,
+  "counts": {
+    "scheduled": 50,
+    "trajectories": 50,
+    "agent_errors": 0,
+    "infra_excluded": 0,
+    "graded": 50,
+    "judge_errors": 0
+  },
+  "error_rate": 0.0,
+  "metrics": [
+    {
+      "key": "metric/judge_verdict_match",
+      "trials": 50,
+      "mean": 1.0,
+      "pass_rate": 1.0
+    }
+  ],
+  "cases": [
+    {
+      "case_id": "fail_coffee_vague",
+      "status": "PASSED",
+      "trials": 5,
+      "passed": 5,
+      "failed": 0,
+      "crashed": 0,
+      "infra_excluded": 0,
+      "not_evaluated": 0,
+      "error_rate": 0.0,
+      "pass_rate": 1.0,
+      "metrics": [
+        {
+          "key": "metric/judge_verdict_match",
+          "method": "mean_over_invocations",
+          "status": "PASSED",
+          "value": 1.0,
+          "pass_rate": 1.0,
+          "threshold": 1.0
+        }
+      ]
+    },
+    {
+      "case_id": "fail_french_revolution_thin",
+      "status": "PASSED",
+      "trials": 5,
+      "passed": 5,
+      "failed": 0,
+      "crashed": 0,
+      "infra_excluded": 0,
+      "not_evaluated": 0,
+      "error_rate": 0.0,
+      "pass_rate": 1.0,
+      "metrics": [
+        {
+          "key": "metric/judge_verdict_match",
+          "method": "mean_over_invocations",
+          "status": "PASSED",
+          "value": 1.0,
+          "pass_rate": 1.0,
+          "threshold": 1.0
+        }
+      ]
+    },
+    {
+      "case_id": "fail_kubernetes_vague",
+      "status": "PASSED",
+      "trials": 5,
+      "passed": 5,
+      "failed": 0,
+      "crashed": 0,
+      "infra_excluded": 0,
+      "not_evaluated": 0,
+      "error_rate": 0.0,
+      "pass_rate": 1.0,
+      "metrics": [
+        {
+          "key": "metric/judge_verdict_match",
+          "method": "mean_over_invocations",
+          "status": "PASSED",
+          "value": 1.0,
+          "pass_rate": 1.0,
+          "threshold": 1.0
+        }
+      ]
+    },
+    {
+      "case_id": "fail_photosynthesis_wrong",
+      "status": "PASSED",
+      "trials": 5,
+      "passed": 5,
+      "failed": 0,
+      "crashed": 0,
+      "infra_excluded": 0,
+      "not_evaluated": 0,
+      "error_rate": 0.0,
+      "pass_rate": 1.0,
+      "metrics": [
+        {
+          "key": "metric/judge_verdict_match",
+          "method": "mean_over_invocations",
+          "status": "PASSED",
+          "value": 1.0,
+          "pass_rate": 1.0,
+          "threshold": 1.0
+        }
+      ]
+    },
+    {
+      "case_id": "fail_tokyo_one_line",
+      "status": "PASSED",
+      "trials": 5,
+      "passed": 5,
+      "failed": 0,
+      "crashed": 0,
+      "infra_excluded": 0,
+      "not_evaluated": 0,
+      "error_rate": 0.0,
+      "pass_rate": 1.0,
+      "metrics": [
+        {
+          "key": "metric/judge_verdict_match",
+          "method": "mean_over_invocations",
+          "status": "PASSED",
+          "value": 1.0,
+          "pass_rate": 1.0,
+          "threshold": 1.0
+        }
+      ]
+    },
+    {
+      "case_id": "pass_coffee",
+      "status": "PASSED",
+      "trials": 5,
+      "passed": 5,
+      "failed": 0,
+      "crashed": 0,
+      "infra_excluded": 0,
+      "not_evaluated": 0,
+      "error_rate": 0.0,
+      "pass_rate": 1.0,
+      "metrics": [
+        {
+          "key": "metric/judge_verdict_match",
+          "method": "mean_over_invocations",
+          "status": "PASSED",
+          "value": 1.0,
+          "pass_rate": 1.0,
+          "threshold": 1.0
+        }
+      ]
+    },
+    {
+      "case_id": "pass_photosynthesis",
+      "status": "PASSED",
+      "trials": 5,
+      "passed": 5,
+      "failed": 0,
+      "crashed": 0,
+      "infra_excluded": 0,
+      "not_evaluated": 0,
+      "error_rate": 0.0,
+      "pass_rate": 1.0,
+      "metrics": [
+        {
+          "key": "metric/judge_verdict_match",
+          "method": "mean_over_invocations",
+          "status": "PASSED",
+          "value": 1.0,
+          "pass_rate": 1.0,
+          "threshold": 1.0
+        }
+      ]
+    },
+    {
+      "case_id": "pass_roman_aqueducts",
+      "status": "PASSED",
+      "trials": 5,
+      "passed": 5,
+      "failed": 0,
+      "crashed": 0,
+      "infra_excluded": 0,
+      "not_evaluated": 0,
+      "error_rate": 0.0,
+      "pass_rate": 1.0,
+      "metrics": [
+        {
+          "key": "metric/judge_verdict_match",
+          "method": "mean_over_invocations",
+          "status": "PASSED",
+          "value": 1.0,
+          "pass_rate": 1.0,
+          "threshold": 1.0
+        }
+      ]
+    },
+    {
+      "case_id": "pass_tcp_handshake",
+      "status": "PASSED",
+      "trials": 5,
+      "passed": 5,
+      "failed": 0,
+      "crashed": 0,
+      "infra_excluded": 0,
+      "not_evaluated": 0,
+      "error_rate": 0.0,
+      "pass_rate": 1.0,
+      "metrics": [
+        {
+          "key": "metric/judge_verdict_match",
+          "method": "mean_over_invocations",
+          "status": "PASSED",
+          "value": 1.0,
+          "pass_rate": 1.0,
+          "threshold": 1.0
+        }
+      ]
+    },
+    {
+      "case_id": "pass_water_cycle",
+      "status": "PASSED",
+      "trials": 5,
+      "passed": 5,
+      "failed": 0,
+      "crashed": 0,
+      "infra_excluded": 0,
+      "not_evaluated": 0,
+      "error_rate": 0.0,
+      "pass_rate": 1.0,
+      "metrics": [
+        {
+          "key": "metric/judge_verdict_match",
+          "method": "mean_over_invocations",
+          "status": "PASSED",
+          "value": 1.0,
+          "pass_rate": 1.0,
+          "threshold": 1.0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "run_id": "run-20261218-215555-aa80",
+  "format_version": "v1",
+  "revision": 2,
+  "kind": "inference_and_grade",
+  "raw_format": "adk_events",
+  "trajectory_format": "atif",
+  "display_name": "researcher topics",
+  "candidate": {
+    "name": "researcher",
+    "fingerprint": "e98a7030e22d"
+  },
+  "state": "SUCCEEDED",
+  "create_time": "2026-12-18T21:55:55.385Z",
+  "start_time": "2026-12-18T21:55:55.385Z",
+  "end_time": "2026-12-18T21:56:41.831Z",
+  "updated_at": "2026-12-18T21:56:41.831Z",
+  "engine": {
+    "name": "agents-cli",
+    "version": "2.0.0a2"
+  },
+  "agent": {
+    "name": "researcher",
+    "framework": "google-adk",
+    "language": "python",
+    "endpoint": "https://acli-researcher-289270257791.us-central1.run.app",
+    "definition_version": "def:d232ae91",
+    "definition_scope": {
+      "sources": [
+        "app_info"
+      ]
+    },
+    "config": {
+      "instructions": "You are an expert researcher. Your goal is to find comprehensive and accurate information on the user's topic.\n    Summarize your findings clearly.\n    If you receive feedback that your research is insufficient, use the feedback to refine your next search.\n    DO NOT output any function calls. Provide your research directly as text."
+    }
+  },
+  "dataset": {
+    "id": "researcher",
+    "name": "researcher topics",
+    "version": "sha256:1c548aaad0422bd65c495377ae50cba6d72e38a8c401b66141940c5e4d4cc227",
+    "uri": "/home/xbill/multi-agent-loop-agents-cli/build/researcher/tests/eval/datasets/researcher.evalset.json",
+    "case_count": 4
+  },
+  "inference": {
+    "model": "gemini-3-flash-preview",
+    "trials_per_case": 5,
+    "replay": "turns"
+  },
+  "grading": {
+    "metrics": [
+      {
+        "name": "custom_response_quality",
+        "kind": "judge",
+        "version": "d5da96a8a013",
+        "scale": [
+          1.0,
+          5.0
+        ],
+        "direction": "higher",
+        "config": {
+          "threshold": null
+        },
+        "aliases": [],
+        "implementation": {
+          "package": "shared-scorer",
+          "version": "0.1.0"
+        },
+        "granularity": "conversation",
+        "aggregation": "single_score"
+      },
+      {
+        "name": "token_usage",
+        "kind": "code",
+        "version": "v1",
+        "direction": "lower",
+        "config": {},
+        "aliases": [
+          "token_count",
+          "token_usage_v1"
+        ],
+        "implementation": {
+          "package": "shared-scorer",
+          "version": "0.1.0"
+        },
+        "granularity": "turn",
+        "aggregation": "mean_over_turns_with_usage"
+      },
+      {
+        "name": "invocation_duration",
+        "kind": "code",
+        "version": "v1",
+        "direction": "lower",
+        "config": {},
+        "aliases": [
+          "duration_seconds",
+          "invocation_duration_v1"
+        ],
+        "implementation": {
+          "package": "shared-scorer",
+          "version": "0.1.0"
+        },
+        "granularity": "turn",
+        "aggregation": "mean_over_timed_turns_ms"
+      }
+    ]
+  },
+  "error_rate": 0.0,
+  "counts": {
+    "scheduled": 20,
+    "trajectories": 20,
+    "agent_errors": 0,
+    "infra_excluded": 0,
+    "graded": 20,
+    "judge_errors": 0,
+    "cases_total": 4
+  }
+}

@@ -1,0 +1,6 @@
+line-length = 130
+extend-exclude = ["build"]
+
+[lint.per-file-ignores]
+# The tests run the eval metrics' code from the specs, as agents-cli does.
+"tests/*" = ["S102", "E501"]

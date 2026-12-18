@@ -1,0 +1,157 @@
+{
+  "run_id": "run-20261218-215555-aa80",
+  "revision": 2,
+  "max_crashed_trials": 0,
+  "counts": {
+    "scheduled": 20,
+    "trajectories": 20,
+    "agent_errors": 0,
+    "infra_excluded": 0,
+    "graded": 20,
+    "judge_errors": 0
+  },
+  "error_rate": 0.0,
+  "metrics": [
+    {
+      "key": "metric/custom_response_quality",
+      "trials": 20,
+      "mean": 4.8
+    },
+    {
+      "key": "metric/token_usage",
+      "trials": 20,
+      "mean": 1561.75
+    },
+    {
+      "key": "metric/invocation_duration",
+      "trials": 20,
+      "mean": 12.8705
+    }
+  ],
+  "cases": [
+    {
+      "case_id": "a2a_protocol",
+      "status": "NOT_EVALUATED",
+      "trials": 5,
+      "passed": 0,
+      "failed": 0,
+      "crashed": 0,
+      "infra_excluded": 0,
+      "not_evaluated": 5,
+      "error_rate": 0.0,
+      "metrics": [
+        {
+          "key": "metric/custom_response_quality",
+          "method": "mean_over_invocations",
+          "status": "INFORMATIONAL",
+          "value": 5.0
+        },
+        {
+          "key": "metric/token_usage",
+          "method": "mean_over_invocations",
+          "status": "INFORMATIONAL",
+          "value": 1679.0
+        },
+        {
+          "key": "metric/invocation_duration",
+          "method": "mean_over_invocations",
+          "status": "INFORMATIONAL",
+          "value": 12.4560366
+        }
+      ]
+    },
+    {
+      "case_id": "history_of_coffee",
+      "status": "NOT_EVALUATED",
+      "trials": 5,
+      "passed": 0,
+      "failed": 0,
+      "crashed": 0,
+      "infra_excluded": 0,
+      "not_evaluated": 5,
+      "error_rate": 0.0,
+      "metrics": [
+        {
+          "key": "metric/custom_response_quality",
+          "method": "mean_over_invocations",
+          "status": "INFORMATIONAL",
+          "value": 4.2
+        },
+        {
+          "key": "metric/token_usage",
+          "method": "mean_over_invocations",
+          "status": "INFORMATIONAL",
+          "value": 2243.8
+        },
+        {
+          "key": "metric/invocation_duration",
+          "method": "mean_over_invocations",
+          "status": "INFORMATIONAL",
+          "value": 19.6857742
+        }
+      ]
+    },
+    {
+      "case_id": "photosynthesis_stages",
+      "status": "NOT_EVALUATED",
+      "trials": 5,
+      "passed": 0,
+      "failed": 0,
+      "crashed": 0,
+      "infra_excluded": 0,
+      "not_evaluated": 5,
+      "error_rate": 0.0,
+      "metrics": [
+        {
+          "key": "metric/custom_response_quality",
+          "method": "mean_over_invocations",
+          "status": "INFORMATIONAL",
+          "value": 5.0
+        },
+        {
+          "key": "metric/token_usage",
+          "method": "mean_over_invocations",
+          "status": "INFORMATIONAL",
+          "value": 1473.4
+        },
+        {
+          "key": "metric/invocation_duration",
+          "method": "mean_over_invocations",
+          "status": "INFORMATIONAL",
+          "value": 10.854775
+        }
+      ]
+    },
+    {
+      "case_id": "tokyo_population_2020",
+      "status": "NOT_EVALUATED",
+      "trials": 5,
+      "passed": 0,
+      "failed": 0,
+      "crashed": 0,
+      "infra_excluded": 0,
+      "not_evaluated": 5,
+      "error_rate": 0.0,
+      "metrics": [
+        {
+          "key": "metric/custom_response_quality",
+          "method": "mean_over_invocations",
+          "status": "INFORMATIONAL",
+          "value": 5.0
+        },
+        {
+          "key": "metric/token_usage",
+          "method": "mean_over_invocations",
+          "status": "INFORMATIONAL",
+          "value": 850.8
+        },
+        {
+          "key": "metric/invocation_duration",
+          "method": "mean_over_invocations",
+          "status": "INFORMATIONAL",
+          "value": 8.48504
+        }
+      ]
+    }
+  ]
+}

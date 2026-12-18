@@ -1,0 +1,18 @@
+# Written by loopgen: the template's metrics plus the ones in the agent spec.
+metrics_to_run:
+- custom_response_quality
+- token_usage
+- invocation_duration
+custom_metrics:
+- name: custom_response_quality
+  kind: llm_judge
+  scale:
+  - 1
+  - 5
+  custom_function_file: response_quality.py
+- name: agent_turn_count
+  kind: code
+  custom_function: |
+    def evaluate(instance):
+        turns = (instance.get("agent_data") or {}).get("turns", [])
+        return {'score': len(turns)}

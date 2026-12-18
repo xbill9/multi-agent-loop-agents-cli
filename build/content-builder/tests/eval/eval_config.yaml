@@ -1,0 +1,39 @@
+# Written by loopgen: the template's metrics plus the ones in the agent spec.
+metrics_to_run:
+- custom_response_quality
+- token_usage
+- invocation_duration
+- course_structure_ok
+custom_metrics:
+- name: custom_response_quality
+  kind: llm_judge
+  scale:
+  - 1
+  - 5
+  custom_function_file: response_quality.py
+- name: agent_turn_count
+  kind: code
+  custom_function: |
+    def evaluate(instance):
+        turns = (instance.get("agent_data") or {}).get("turns", [])
+        return {'score': len(turns)}
+- name: course_structure_ok
+  kind: code
+  custom_function: |
+    def evaluate(instance):
+        import re
+        r = instance.get("response")
+        md = "".join(p.get("text") or "" for p in r.get("parts", [])) if isinstance(r, dict) else str(r or "")
+        heads, fence = [], False
+        for line in md.splitlines():
+            if re.match(r"^\s*(```|~~~)", line):
+                fence = not fence
+            elif not fence and re.match(r"^#{1,6}[ \t]", line):
+                heads.append(line)
+        doubled = [h for h in heads if re.match(r"^(#{1,6})[ \t]+#", h)]
+        h1 = [h for h in heads if re.match(r"^#[ \t]", h) and h not in doubled]
+        h2 = [h for h in heads if re.match(r"^##[ \t]", h) and h not in doubled]
+        ok = len(h1) == 1 and len(h2) >= 3 and not doubled
+        return {"score": 1.0 if ok else 0.0, "explanation": f"h1={len(h1)} h2={len(h2)} doubled={len(doubled)}"}
+thresholds:
+  course_structure_ok: 1.0

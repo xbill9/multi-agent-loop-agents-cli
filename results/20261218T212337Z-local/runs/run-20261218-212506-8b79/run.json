@@ -1,0 +1,141 @@
+{
+  "run_id": "run-20261218-212506-8b79",
+  "format_version": "v1",
+  "revision": 2,
+  "kind": "inference_and_grade",
+  "raw_format": "adk_events",
+  "trajectory_format": "atif",
+  "display_name": "content builder courses",
+  "candidate": {
+    "name": "content-builder",
+    "fingerprint": "14f6e3ca4a6f"
+  },
+  "state": "SUCCEEDED",
+  "verdict": "PASS",
+  "create_time": "2026-12-18T21:25:06.873Z",
+  "start_time": "2026-12-18T21:25:06.873Z",
+  "end_time": "2026-12-18T21:25:55.843Z",
+  "updated_at": "2026-12-18T21:25:55.843Z",
+  "engine": {
+    "name": "agents-cli",
+    "version": "2.0.0a2"
+  },
+  "agent": {
+    "name": "content-builder",
+    "framework": "google-adk",
+    "language": "python",
+    "endpoint": "http://127.0.0.1:8003",
+    "definition_version": "def:a8f9b730",
+    "definition_scope": {
+      "sources": [
+        "app_info",
+        "agent_dir"
+      ],
+      "agent_directory": "app",
+      "file_count": 5
+    },
+    "config": {
+      "instructions": "You are an expert course creator.\n    Take the approved 'research_findings' and transform them into a well-structured, engaging course module.\n\n    **Formatting Rules:**\n    1. Start with a main title using a single `#` (H1).\n    2. Use `##` (H2) for main section headings. These will be used for the Table of Contents.\n    3. Use bullet points and clear paragraphs.\n    4. Maintain a professional but engaging tone.\n\n    Ensure the content directly addresses the user's original request."
+    }
+  },
+  "dataset": {
+    "id": "content_builder",
+    "name": "content builder courses",
+    "version": "sha256:2d75461696695c07796b2a4a2be03d7d18362013c746d14acbe3f91d044d7df4",
+    "uri": "/home/xbill/multi-agent-loop-agents-cli/build/content-builder/tests/eval/datasets/content_builder.evalset.json",
+    "case_count": 4
+  },
+  "inference": {
+    "model": "gemini-3-flash-preview",
+    "configured_model": "gemini-3-flash-preview",
+    "trials_per_case": 5,
+    "replay": "turns"
+  },
+  "grading": {
+    "metrics": [
+      {
+        "name": "custom_response_quality",
+        "kind": "judge",
+        "version": "d5da96a8a013",
+        "scale": [
+          1.0,
+          5.0
+        ],
+        "direction": "higher",
+        "config": {
+          "threshold": null
+        },
+        "aliases": [],
+        "implementation": {
+          "package": "shared-scorer",
+          "version": "0.1.0"
+        },
+        "granularity": "conversation",
+        "aggregation": "single_score"
+      },
+      {
+        "name": "token_usage",
+        "kind": "code",
+        "version": "v1",
+        "direction": "lower",
+        "config": {},
+        "aliases": [
+          "token_count",
+          "token_usage_v1"
+        ],
+        "implementation": {
+          "package": "shared-scorer",
+          "version": "0.1.0"
+        },
+        "granularity": "turn",
+        "aggregation": "mean_over_turns_with_usage"
+      },
+      {
+        "name": "invocation_duration",
+        "kind": "code",
+        "version": "v1",
+        "direction": "lower",
+        "config": {},
+        "aliases": [
+          "duration_seconds",
+          "invocation_duration_v1"
+        ],
+        "implementation": {
+          "package": "shared-scorer",
+          "version": "0.1.0"
+        },
+        "granularity": "turn",
+        "aggregation": "mean_over_timed_turns_ms"
+      },
+      {
+        "name": "course_structure_ok",
+        "kind": "code",
+        "version": "5ce45ed0355f",
+        "direction": "higher",
+        "threshold": 1.0,
+        "config": {
+          "threshold": 1.0
+        },
+        "aliases": [],
+        "implementation": {
+          "package": "shared-scorer",
+          "version": "0.1.0"
+        },
+        "granularity": "conversation",
+        "aggregation": "single_score"
+      }
+    ]
+  },
+  "error_rate": 0.0,
+  "counts": {
+    "scheduled": 20,
+    "trajectories": 20,
+    "agent_errors": 0,
+    "infra_excluded": 0,
+    "graded": 20,
+    "judge_errors": 0,
+    "cases_total": 4,
+    "cases_passed": 4,
+    "cases_failed": 0
+  }
+}

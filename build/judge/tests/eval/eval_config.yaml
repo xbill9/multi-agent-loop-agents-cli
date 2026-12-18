@@ -1,0 +1,32 @@
+# Written by loopgen: the template's metrics plus the ones in the agent spec.
+metrics_to_run:
+- judge_verdict_match
+custom_metrics:
+- name: judge_verdict_match
+  kind: code
+  custom_function: |
+    def evaluate(instance):
+        import json, re
+        def text(v):
+            if isinstance(v, str):
+                return v
+            if isinstance(v, dict):
+                if "parts" in v:
+                    return "".join(p.get("text") or "" for p in v["parts"] if isinstance(p, dict))
+                for k in ("response", "text", "content"):
+                    if k in v:
+                        return text(v[k])
+            return ""
+        def verdict(s):
+            for c in [s.strip(), *re.findall(r"\{.*?\}", s, re.S)]:
+                try:
+                    d = json.loads(c)
+                except Exception:
+                    continue
+                if isinstance(d, dict) and str(d.get("status", "")).lower() in ("pass", "fail"):
+                    return str(d["status"]).lower()
+            return None
+        want, got = verdict(text(instance.get("reference"))), verdict(text(instance.get("response")))
+        return {"score": 1.0 if want and got == want else 0.0, "explanation": f"labeled {want}, judged {got}"}
+thresholds:
+  judge_verdict_match: 1.0

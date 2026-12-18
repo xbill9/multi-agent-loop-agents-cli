@@ -1,0 +1,199 @@
+{
+  "run_id": "run-20261218-215708-7024",
+  "revision": 2,
+  "max_crashed_trials": 0,
+  "counts": {
+    "scheduled": 20,
+    "trajectories": 20,
+    "agent_errors": 0,
+    "infra_excluded": 0,
+    "graded": 20,
+    "judge_errors": 0
+  },
+  "error_rate": 0.0,
+  "metrics": [
+    {
+      "key": "metric/custom_response_quality",
+      "trials": 20,
+      "mean": 5.0
+    },
+    {
+      "key": "metric/token_usage",
+      "trials": 20,
+      "mean": 2245.3
+    },
+    {
+      "key": "metric/invocation_duration",
+      "trials": 20,
+      "mean": 12.97285
+    },
+    {
+      "key": "metric/course_structure_ok",
+      "trials": 20,
+      "mean": 1.0,
+      "pass_rate": 1.0
+    }
+  ],
+  "cases": [
+    {
+      "case_id": "course_aqueducts",
+      "status": "PASSED",
+      "trials": 5,
+      "passed": 5,
+      "failed": 0,
+      "crashed": 0,
+      "infra_excluded": 0,
+      "not_evaluated": 0,
+      "error_rate": 0.0,
+      "pass_rate": 1.0,
+      "metrics": [
+        {
+          "key": "metric/custom_response_quality",
+          "method": "mean_over_invocations",
+          "status": "INFORMATIONAL",
+          "value": 5.0
+        },
+        {
+          "key": "metric/token_usage",
+          "method": "mean_over_invocations",
+          "status": "INFORMATIONAL",
+          "value": 2244.4
+        },
+        {
+          "key": "metric/invocation_duration",
+          "method": "mean_over_invocations",
+          "status": "INFORMATIONAL",
+          "value": 13.0936278
+        },
+        {
+          "key": "metric/course_structure_ok",
+          "method": "mean_over_invocations",
+          "status": "PASSED",
+          "value": 1.0,
+          "pass_rate": 1.0,
+          "threshold": 1.0
+        }
+      ]
+    },
+    {
+      "case_id": "course_coffee",
+      "status": "PASSED",
+      "trials": 5,
+      "passed": 5,
+      "failed": 0,
+      "crashed": 0,
+      "infra_excluded": 0,
+      "not_evaluated": 0,
+      "error_rate": 0.0,
+      "pass_rate": 1.0,
+      "metrics": [
+        {
+          "key": "metric/custom_response_quality",
+          "method": "mean_over_invocations",
+          "status": "INFORMATIONAL",
+          "value": 5.0
+        },
+        {
+          "key": "metric/token_usage",
+          "method": "mean_over_invocations",
+          "status": "INFORMATIONAL",
+          "value": 2361.4
+        },
+        {
+          "key": "metric/invocation_duration",
+          "method": "mean_over_invocations",
+          "status": "INFORMATIONAL",
+          "value": 14.09191
+        },
+        {
+          "key": "metric/course_structure_ok",
+          "method": "mean_over_invocations",
+          "status": "PASSED",
+          "value": 1.0,
+          "pass_rate": 1.0,
+          "threshold": 1.0
+        }
+      ]
+    },
+    {
+      "case_id": "course_photosynthesis",
+      "status": "PASSED",
+      "trials": 5,
+      "passed": 5,
+      "failed": 0,
+      "crashed": 0,
+      "infra_excluded": 0,
+      "not_evaluated": 0,
+      "error_rate": 0.0,
+      "pass_rate": 1.0,
+      "metrics": [
+        {
+          "key": "metric/custom_response_quality",
+          "method": "mean_over_invocations",
+          "status": "INFORMATIONAL",
+          "value": 5.0
+        },
+        {
+          "key": "metric/token_usage",
+          "method": "mean_over_invocations",
+          "status": "INFORMATIONAL",
+          "value": 2299.2
+        },
+        {
+          "key": "metric/invocation_duration",
+          "method": "mean_over_invocations",
+          "status": "INFORMATIONAL",
+          "value": 13.1296784
+        },
+        {
+          "key": "metric/course_structure_ok",
+          "method": "mean_over_invocations",
+          "status": "PASSED",
+          "value": 1.0,
+          "pass_rate": 1.0,
+          "threshold": 1.0
+        }
+      ]
+    },
+    {
+      "case_id": "course_tcp",
+      "status": "PASSED",
+      "trials": 5,
+      "passed": 5,
+      "failed": 0,
+      "crashed": 0,
+      "infra_excluded": 0,
+      "not_evaluated": 0,
+      "error_rate": 0.0,
+      "pass_rate": 1.0,
+      "metrics": [
+        {
+          "key": "metric/custom_response_quality",
+          "method": "mean_over_invocations",
+          "status": "INFORMATIONAL",
+          "value": 5.0
+        },
+        {
+          "key": "metric/token_usage",
+          "method": "mean_over_invocations",
+          "status": "INFORMATIONAL",
+          "value": 2076.2
+        },
+        {
+          "key": "metric/invocation_duration",
+          "method": "mean_over_invocations",
+          "status": "INFORMATIONAL",
+          "value": 11.575905
+        },
+        {
+          "key": "metric/course_structure_ok",
+          "method": "mean_over_invocations",
+          "status": "PASSED",
+          "value": 1.0,
+          "pass_rate": 1.0,
+          "threshold": 1.0
+        }
+      ]
+    }
+  ]
+}

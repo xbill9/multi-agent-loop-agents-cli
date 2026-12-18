@@ -1,0 +1,80 @@
+{
+  "metadata": {
+    "format_version": "v1",
+    "name": "researcher",
+    "description": "Research requests. Search use is read from grounding metadata (researcher_searched); relevance and specificity by rubric.",
+    "adk": {
+      "name": "researcher topics"
+    }
+  },
+  "test_cases": [
+    {
+      "eval_case_id": "tokyo_population_2020",
+      "case_version": "sha256:7f8398d0c3e2515cbae739e2b054cee83f31c78efc2dde755074943839ce63c1",
+      "prompt": {
+        "role": "user",
+        "parts": [
+          {
+            "text": "Find the population of Tokyo in 2020."
+          }
+        ]
+      },
+      "session": {
+        "user_id": "eval_user",
+        "state": {},
+        "app_name": "app"
+      }
+    },
+    {
+      "eval_case_id": "history_of_coffee",
+      "case_version": "sha256:1f36742c2828ad316330fd2bd1978dc55703063dad7d5a22dc1a8e604d64af6b",
+      "prompt": {
+        "role": "user",
+        "parts": [
+          {
+            "text": "Research the history of coffee for a short course."
+          }
+        ]
+      },
+      "session": {
+        "user_id": "eval_user",
+        "state": {},
+        "app_name": "app"
+      }
+    },
+    {
+      "eval_case_id": "photosynthesis_stages",
+      "case_version": "sha256:b5b9325698ff81b5638fc2d513f24b33198b85c8522d65674b4948fbd182de3c",
+      "prompt": {
+        "role": "user",
+        "parts": [
+          {
+            "text": "Research the main stages of photosynthesis for a beginner course."
+          }
+        ]
+      },
+      "session": {
+        "user_id": "eval_user",
+        "state": {},
+        "app_name": "app"
+      }
+    },
+    {
+      "eval_case_id": "a2a_protocol",
+      "case_version": "sha256:8a29ecdad4fd8ec8b40d9be812158c43133c485b9072f909efdb2861ebca681c",
+      "prompt": {
+        "role": "user",
+        "parts": [
+          {
+            "text": "Research how Google's Agent2Agent (A2A) protocol lets AI agents talk to each other."
+          }
+        ]
+      },
+      "session": {
+        "user_id": "eval_user",
+        "state": {},
+        "app_name": "app"
+      }
+    }
+  ]
+}
