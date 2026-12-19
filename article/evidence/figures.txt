@@ -1,0 +1,24 @@
+env: none (counts computed from results/ by the script in this commit; versions are in versions.txt)
+
+local researcher 0 of 20 passed, agent errors 0 [('custom_response_quality', 4.95), ('token_usage', 1622.15), ('invocation_duration', 13.0931)] cost $0.092 {'trials': 20, 'searched': 20, 'queries': 91}
+   local searched 20 of 20, 91 queries
+local judge 50 of 50 passed, agent errors 0 [('judge_verdict_match', 1.0)] cost $0.064 
+local content_builder 20 of 20 passed, agent errors 0 [('custom_response_quality', 4.95), ('token_usage', 2189.05), ('invocation_duration', 11.533), ('course_structure_ok', 1.0)] cost $0.107 
+cloud researcher 0 of 20 passed, agent errors 0 [('custom_response_quality', 4.8), ('token_usage', 1561.75), ('invocation_duration', 12.8705)] cost $0.088 {'trials': 20, 'searched': 20, 'queries': 86}
+   cloud searched 20 of 20, 86 queries
+cloud judge 50 of 50 passed, agent errors 0 [('judge_verdict_match', 1.0)] cost $0.066 
+cloud content_builder 20 of 20 passed, agent errors 0 [('custom_response_quality', 5.0), ('token_usage', 2245.3), ('invocation_duration', 12.9728), ('course_structure_ok', 1.0)] cost $0.111 
+trials per target {'local': 90, 'cloud': 90}
+Cloud Run eval cost total $0.26
+40.9 s ['pass'] Create a course about the Tokyo population in 2020.
+39.3 s ['pass'] Create a course about curling.
+44.2 s ['pass'] Create a course about the Agent2Agent protocol's agent card fields.
+46.8 s ['pass'] Create a course about the history of coffee.
+133.8 s ['fail', 'pass'] Create a course about the 1904 Olympic marathon. It must give every finisher's name, natio
+249.6 s ['fail', 'pass'] Create a course about the 1904 Olympic marathon. It must give every finisher's name, natio
+37.2 s ['pass'] Create a course about the history of coffee that covers colonial labour, coffee leaf rust 
+86.6 s ['pass'] Create a course about the Antikythera mechanism with the tooth count of every surviving ge
+log only: 9 events in 120.0 s from https://acli-orchestrator-289270257791.us-central1.run.app; course 6335 chars pass in round 1
+log only: 9 events in 117.6 s from https://acli-orchestrator-289270257791.us-central1.run.app; course 4765 chars pass in round 1
+spec lines 158 lines
+generator 835 lines

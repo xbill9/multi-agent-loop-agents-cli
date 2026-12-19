@@ -1,0 +1,8 @@
+env: none
+2026-12-19, Chrome.
+Local: make up, http://127.0.0.1:8004/dev-ui/?app=app, "Create a course about the history of coffee.": judge pass in round 1, content_builder wrote the course, 10 events.
+Cloud Run: Agent Command Center (agents-cli hub, localhost:8090) -> orchestrator -> Playground, environment Development; 1904 Olympic marathon prompt; course answered by content_builder, 10 events, 14.9K tokens. No virtualenv created.
+Inspect: draws course_creation_pipeline -> research_loop (researcher, judge, research_loop_exit), content_builder; creates a .venv in the project it reads.
+gcloud run services proxy on localhost:18091, /dev-ui/: scripts answer 403 "Forbidden: origin not allowed" with Origin http://localhost:18091, 200 with no Origin header.
+Agent card without a token: 403.
+maxScale 1, containerConcurrency 16 on all four services.

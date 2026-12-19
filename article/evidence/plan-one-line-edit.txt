@@ -1,0 +1,22 @@
+python3 -m loopgen plan --diff
+
+loop course-creator -> project aisprint-491218, us-central1
+
+  = acli-researcher          no change
+  = acli-judge               no change
+  = acli-content-builder     no change
+  ~ acli-orchestrator        update
+      ~app/agent.py
+--- build/orchestrator/app/agent.py
++++ staging/orchestrator/app/agent.py
+@@ -71,7 +71,7 @@
+     sub_agents=[
+         LoopAgent(
+             name="research_loop",
+-            max_iterations=3,
++            max_iterations=4,
+             sub_agents=[researcher, judge, research_loop_exit],
+         ),
+         content_builder,
+
+Plan: 0 to add, 1 to change, 0 to destroy.

@@ -1,0 +1,9 @@
+~ deploying acli-researcher (b350c4615ce7a1b2)
+  https://acli-researcher-289270257791.us-central1.run.app  (167 s)
+~ deploying acli-judge (6c94ed8f18e81cc4)
+  https://acli-judge-289270257791.us-central1.run.app  (167 s)
+~ deploying acli-content-builder (874b1570d382cb23)
+  https://acli-content-builder-289270257791.us-central1.run.app  (176 s)
+~ deploying acli-orchestrator (d341112ac7959304)
+  https://acli-orchestrator-289270257791.us-central1.run.app  (168 s)
+granted roles/run.invoker on 3 leaf services to serviceAccount:289270257791-compute@developer.gserviceaccount.com
