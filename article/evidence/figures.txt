@@ -1,4 +1,5 @@
-env: none (counts computed from results/ by the script in this commit; versions are in versions.txt)
+Counts computed in Python from results/ and the ask logs.
+Versions: local servers google-adk 2.17.1, google-genai 3.12.0, a2a-sdk 1.4.1; Cloud Run images google-adk 2.15.1, google-genai 2.34.0, a2a-sdk 1.4.0 (uv.lock).
 
 local researcher 0 of 20 passed, agent errors 0 [('custom_response_quality', 4.95), ('token_usage', 1622.15), ('invocation_duration', 13.0931)] cost $0.092 {'trials': 20, 'searched': 20, 'queries': 91}
    local searched 20 of 20, 91 queries
@@ -22,3 +23,8 @@ log only: 9 events in 120.0 s from https://acli-orchestrator-289270257791.us-cen
 log only: 9 events in 117.6 s from https://acli-orchestrator-289270257791.us-central1.run.app; course 4765 chars pass in round 1
 spec lines 158 lines
 generator 835 lines
+
+Demanding prompts, 7 runs, judge verdicts by round: [['fail', 'fail', 'fail'], ['pass'], ['pass'], ['fail', 'pass'], ['fail', 'pass'], ['pass'], ['pass']]
+passed in round one: 4 of 7
+failed round one, passed round two: 2 of 7
+failed all three rounds: 1 of 7

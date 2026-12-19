@@ -2,6 +2,12 @@
 
 Measured results, newest first.
 
+## 2026-12-19: the retry path on Cloud Run, and the web UIs
+
+Seven runs of demanding prompts: 4 passed in round one, 2 failed round one and passed round two, 1 failed all three rounds. In the last one `LoopAgent` stopped at `max_iterations` and the content builder still wrote a course; the spec has no field for rounds running out. Raw events: `results/ask-cloud-retry-*.json`; logs and the tally: `article/evidence/`.
+
+Agent Command Center's Playground (environment Development) drove the private orchestrator to a finished course. Its Inspect page creates a `.venv` in the project it reads. `/dev-ui/` through `gcloud run services proxy` gets 403 `Forbidden: origin not allowed` for its scripts unless the service sets `ALLOW_ORIGINS`.
+
 ## 2026-12-18: generated loop, local and on Cloud Run, 5 trials per case
 
 Setup: agents-cli 2.0.0a2, template `adk_python`, `gemini-3-flash-preview` on Vertex AI (`GOOGLE_CLOUD_LOCATION=global`), project `aisprint-491218`, Cloud Run `us-central1`. Local servers ran with system Python 3.14.7 and google-adk 2.17.1; the Cloud Run images run Python 3.12 and google-adk 2.15.1 from each project's `uv.lock`. The template's response-quality judge uses `gemini-4-hydrogen`. Counts and means below are the `run` documents `agents-cli eval run --json` returned, copied into each `summary.json`.
@@ -30,7 +36,7 @@ Eval cost as agents-cli reports it (`usage.cost_usd`), Cloud Run run: researcher
 | Create a course about curling. | 39.3 | 1 | 7,206 chars |
 | Create a course about the Agent2Agent protocol's agent card fields. | 44.2 | 1 | 7,466 chars |
 
-Raw events: `results/ask-cloud-*.json`. The judge passed the first round of research every time, so the loop's retry branch ran in none of these; `tests/test_loop_parts.py` covers its exit check on `pass`, `fail` and unparsable feedback. Without an ID token, a leaf's agent card returns 403.
+Raw events: `results/ask-cloud-*.json`. The judge passed the first round of research in all four; the retry runs are above. `tests/test_loop_parts.py` covers its exit check on `pass`, `fail` and unparsable feedback. Without an ID token, a leaf's agent card returns 403.
 
 Deploys: 160 to 225 s per service (`state/deployed.json` keeps the latest).
 
