@@ -1,0 +1,15 @@
+Agents From Specs: Generating a Four-Agent ADK Loop With Agents CLI 2.0, Plan and Apply Included
+
+Four YAML specs become four ADK agents on Cloud Run. Agents CLI 2.0 alpha generates and deploys each project, and a Terraform-style plan shows what every spec edit changes.
+
+What is in it:
+
+- 🟢 158 lines of YAML generate four ADK projects, deployed as four private Cloud Run services
+- 🟢 A one-line spec edit plans as 0 to add, 1 to change, 0 to destroy
+- 🟢 Judge: 50 of 50 correct verdicts on Cloud Run
+- 🟢 Content builder: 20 of 20 on format; researcher: 20 of 20 used Google Search
+
+dev.to (Google Developer Experts): https://dev.to/gde/agents-from-specs-generating-a-four-agent-adk-loop-with-agents-cli-20-plan-and-apply-included-1l9e
+Medium: https://medium.com/@xbill999/agents-from-specs-generating-a-four-agent-adk-loop-with-agents-cli-2-0-plan-and-apply-included-38749cf68e01
+Substack: https://xbill9.substack.com/p/agents-from-specs-generating-a-four
+GitHub: https://github.com/xbill9/multi-agent-loop-agents-cli

@@ -1,0 +1,13 @@
+This article provides a step by step guide to generating a multi-agent loop from specs with Agents CLI 2.0 alpha. A researcher, a judge, a content builder and an orchestrator are each described in YAML. A small generator runs agents-cli create for each one, fills in the agent, and deploys the result to Cloud Run with a plan and apply workflow like Terraform's.
+
+https://github.com/xbill9/multi-agent-loop-agents-cli
+
+158 lines of YAML describe the whole system, and a one-line edit plans as one changed service. On Cloud Run the generated judge gave the right verdict in 50 of 50 eval trials, the content builder passed its format check in 20 of 20, and the researcher searched Google in 20 of 20. On harder prompts the loop sent research back for another round, and one run showed a gap in the spec: a course was written after the judge failed all three rounds.
+
+Dev.to is here: https://dev.to/gde/agents-from-specs-generating-a-four-agent-adk-loop-with-agents-cli-20-plan-and-apply-included-1l9e
+
+Medium is here: https://medium.com/@xbill999/agents-from-specs-generating-a-four-agent-adk-loop-with-agents-cli-2-0-plan-and-apply-included-38749cf68e01
+
+Substack is here: https://xbill9.substack.com/p/agents-from-specs-generating-a-four
+
+My LinkedIn post is here: https://www.linkedin.com/feed/update/urn:li:activity:7541149521339121665/

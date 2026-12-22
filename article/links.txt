@@ -1,0 +1,9 @@
+# Published 2026-12-22. No AWS Builder Center copy.
+devto-gde = https://dev.to/gde/agents-from-specs-generating-a-four-agent-adk-loop-with-agents-cli-20-plan-and-apply-included-1l9e
+devto-aws = SKIP
+builder = SKIP
+medium = https://medium.com/@xbill999/agents-from-specs-generating-a-four-agent-adk-loop-with-agents-cli-2-0-plan-and-apply-included-38749cf68e01
+substack = https://xbill9.substack.com/p/agents-from-specs-generating-a-four
+linkedin-article = https://www.linkedin.com/pulse/agents-from-specs-generating-four-agent-adk-loop-cli-20-mclean-gk2mc/
+repo = https://github.com/xbill9/multi-agent-loop-agents-cli
+linkedin = https://www.linkedin.com/feed/update/urn:li:activity:7541149521339121665/
